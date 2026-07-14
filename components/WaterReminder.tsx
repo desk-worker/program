@@ -31,7 +31,7 @@ export default function WaterReminder() {
 
       // Različite poruke za raznolikost
       const messages = [
-        "Time for a glass of water! 💧 Hydration helps reduce hot flashes.",
+        "Time for a glass of water! 💧 Hydration helps reduce muscle stiffness.",
         "Water break! 💧 Your joints and skin will thank you.",
         "Don't forget to drink water! 💧 Stay hydrated, stay energized.",
         "Quick reminder: have you had water recently? 💧",
@@ -41,7 +41,7 @@ export default function WaterReminder() {
       const msg = messages[Math.floor(Math.random() * messages.length)];
       const remaining = target - glasses;
 
-      new Notification("Veronica Method 💧", {
+      new Notification("DeskReset 💧", {
         body: `${msg}\n${remaining} glasses remaining today.`,
         icon: "/icon-192.png",
         tag: "water-reminder", // Zamenjuje prethodnu notifikaciju

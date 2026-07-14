@@ -30,25 +30,25 @@ body {
 }
 
 /* =======================================================
-   Veronica Method PREMIUM THEME
+   DeskReset PREMIUM THEME
    Light: prljavo roza / dusty rose — toplo, mekano
    Dark: royal ljubičasta sa zlatnim/narandžastim akcentima
 ======================================================= */
 
 :root {
-  --bg-base: #e5d5da;
-  --rose: #a8687a;
-  --rose-light: #dcc0c8;
-  --rose-dark: #6b3a4d;
-  --text-main: #2a1a22;
-  --text-muted: #4d3842;
-  --text-subtle: #6d5560;
-  --line: rgba(140, 100, 118, 0.3);
-  --card-bg: rgba(255, 248, 250, 0.88);
-  --card-hover: rgba(255, 248, 250, 0.96);
-  --accent: #a8687a;
-  --accent-border: rgba(168, 104, 122, 0.35);
-  --accent-glow: rgba(168, 104, 122, 0.2);
+  --bg-base: #f0f4f8;
+  --rose: #2563eb;
+  --rose-light: #dbeafe;
+  --rose-dark: #1d4ed8;
+  --text-main: #1e293b;
+  --text-muted: #475569;
+  --text-subtle: #64748b;
+  --line: rgba(100, 116, 139, 0.2);
+  --card-bg: rgba(255, 255, 255, 0.92);
+  --card-hover: rgba(255, 255, 255, 0.97);
+  --accent: #2563eb;
+  --accent-border: rgba(37, 99, 235, 0.25);
+  --accent-glow: rgba(37, 99, 235, 0.15);
 }
 
 html.dark {
@@ -174,23 +174,9 @@ a:focus-visible {
 
 /* =======================================================
    READABILITY — pojačan kontrast za muted boje
-   Ove boje su previše svetle na svetloj pozadini
 ======================================================= */
 
-/* #b98fa1 → tamnija varijanta za bolju čitljivost */
-.text-\[\#b98fa1\] { color: #7d5565 !important; }
-.text-\[\#b98fa1\]\/60 { color: rgba(125, 85, 101, 0.75) !important; }
-
-/* #7b6870 → tamnija */
-.text-\[\#7b6870\] { color: #4d3842 !important; }
-
-/* #d8a7b5 kao tekst boja → tamnija za čitljivost */
-.text-\[\#d8a7b5\] { color: #8f5a6d !important; }
-.text-\[\#d6a7b1\] { color: #8f5a6d !important; }
-
-/* Stare boje koje se još koriste */
-.text-\[\#b87d8e\] { color: #8f5a6d !important; }
-.text-\[\#c4909e\] { color: #8f5a6d !important; }
+/* Keep default text colors — they already have good contrast on light blue-gray bg */
 
 /* =======================================================
    GLOBAL SPACING OVERRIDES
@@ -286,25 +272,25 @@ main > *:first-child {
 ======================================================= */
 
 ::-webkit-scrollbar { width: 14px; }
-::-webkit-scrollbar-track { background: #e8dade; border-radius: 7px; }
-::-webkit-scrollbar-thumb { background: #c9a8b2; border-radius: 7px; border: 3px solid #e8dade; }
+::-webkit-scrollbar-track { background: #e8eef4; border-radius: 7px; }
+::-webkit-scrollbar-thumb { background: #94a3b8; border-radius: 7px; border: 3px solid #e8eef4; }
 ::-webkit-scrollbar-thumb:hover { background: var(--accent); }
 
 ::-webkit-scrollbar-button:single-button:vertical:decrement {
   height: 14px;
-  background: #e8dade url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 5l4 5H4z' fill='%23c4909e'/%3E%3C/svg%3E") center no-repeat;
+  background: #e8eef4 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 5l4 5H4z' fill='%2394a3b8'/%3E%3C/svg%3E") center no-repeat;
   background-size: 10px;
   border-radius: 7px 7px 0 0;
 }
 
 ::-webkit-scrollbar-button:single-button:vertical:increment {
   height: 14px;
-  background: #e8dade url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 11l4-5H4z' fill='%23c4909e'/%3E%3C/svg%3E") center no-repeat;
+  background: #e8eef4 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 11l4-5H4z' fill='%2394a3b8'/%3E%3C/svg%3E") center no-repeat;
   background-size: 10px;
   border-radius: 0 0 7px 7px;
 }
 
-* { scrollbar-width: auto; scrollbar-color: #c9a8b2 #e8dade; }
+* { scrollbar-width: auto; scrollbar-color: #94a3b8 #e8eef4; }
 
 /* =======================================================
    MOBILE APP OPTIMIZATIONS

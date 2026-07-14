@@ -9,7 +9,7 @@ export default function RefundPage() {
 
         <div className="space-y-8 text-[#6f5a62] leading-relaxed">
           <p className="text-lg">
-            We want you to feel confident trying Veronica Method. If our program isn&apos;t the right fit
+            We want you to feel confident trying DeskReset. If our program isn&apos;t the right fit
             for you, we offer a full refund within 30 days of purchase — no questions asked.
           </p>
 
@@ -49,7 +49,7 @@ export default function RefundPage() {
 
           <div className="pt-6 border-t border-[#f0e3e8]">
             <p className="text-sm text-[#b98fa1] italic">
-              Last updated: May 2026. This policy applies to all purchases made through Veronica Method.
+              Last updated: May 2026. This policy applies to all purchases made through DeskReset.
             </p>
           </div>
         </div>

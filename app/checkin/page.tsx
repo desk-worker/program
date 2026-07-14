@@ -14,14 +14,14 @@ export default function CheckinPage() {
   const [symptoms, setSymptoms] = useState<string[]>([]);
 
   const options = [
-    "Hot flashes",
-    "Poor sleep",
-    "Joint pain",
-    "Bloating",
-    "Low mood",
+    "Back pain",
+    "Neck stiffness",
+    "Shoulder tension",
+    "Wrist pain",
+    "Eye strain",
+    "Headache",
     "Low energy",
-    "Incontinence",
-    "Pelvic pressure",
+    "Stress",
   ];
 
   function toggle(item: string) {
@@ -138,9 +138,9 @@ export default function CheckinPage() {
 
         {/* Time */}
         <div className="mb-8">
-          <p className="mb-3 text-[#4a3f44]">Today&apos;s Time Available</p>
+          <p className="mb-3 text-[#4a3f44]">Time for exercises today</p>
           <div className="grid md:grid-cols-3 gap-4">
-            {["10 min", "20 min", "30+ min"].map((item) => (
+            {["5 min", "10 min", "15+ min"].map((item) => (
               <button
                 key={item}
                 onClick={() => setTime(item)}
@@ -158,7 +158,7 @@ export default function CheckinPage() {
 
         {/* Symptoms */}
         <div className="mb-10">
-          <p className="mb-3 text-[#4a3f44]">Symptoms Today</p>
+          <p className="mb-3 text-[#4a3f44]">Issues Today</p>
           <div className="grid md:grid-cols-2 gap-4">
             {options.map((item) => {
               const active = symptoms.includes(item);

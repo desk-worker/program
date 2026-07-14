@@ -140,7 +140,7 @@ export default function WeeklySummaryPage() {
         <Link href="/dashboard" className="btn-primary">Dashboard</Link>
         <Link href="/progress" className="btn-outline">Full Progress</Link>
         <Link href="/journal" className="btn-outline">Journal</Link>
-        <ShareButton text={`Week ${week} done! ${data.sessionsCompleted} sessions completed 🧘‍♀️ #VeronicaMethod`} />
+        <ShareButton text={`Week ${week} done! ${data.sessionsCompleted} sessions completed 🪑 #DeskReset`} />
       </div>
     </main>
   );

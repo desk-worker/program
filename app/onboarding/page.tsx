@@ -31,22 +31,22 @@ export default function OnboardingPage() {
     {
       icon: "✅",
       title: "Assessment Complete",
-      desc: "We've analyzed your symptoms, goals and body metrics to create your personalized plan.",
+      desc: "We've analyzed your desk habits, pain points and goals to create your personalized plan.",
     },
     {
-      icon: "🥗",
-      title: "Meal Plan Ready",
-      desc: "Your budget-friendly meal plan is generated. Day 1 includes all 4 meals with full recipes.",
+      icon: "🪑",
+      title: "Desk Exercises Ready",
+      desc: "Daily sessions tailored to your problem areas. Starting with gentle Foundation phase.",
     },
     {
-      icon: "🧘‍♀️",
-      title: "Exercise Program Set",
-      desc: "Daily sessions tailored to your symptoms. Starting with gentle Foundation phase exercises.",
+      icon: "🧍",
+      title: "Posture Program Set",
+      desc: "Posture correction, stretches and mobility routines customized for your sitting hours.",
     },
     {
       icon: "📊",
       title: "Tracking Activated",
-      desc: "Your progress dashboard, check-ins and achievements are ready to track your journey.",
+      desc: "Your progress dashboard, daily check-ins and achievements are ready.",
     },
   ];
 
@@ -66,7 +66,7 @@ export default function OnboardingPage() {
   return (
     <main className="max-w-2xl mx-auto px-6 py-10">
       <section className="soft-card p-8 text-center mb-6">
-        <div className="text-4xl mb-4">🌸</div>
+        <div className="text-4xl mb-4">🪑</div>
         <h1 className="text-4xl mb-2 text-[#4a3f44]">Setting Up Your Plan</h1>
         <p className="text-[#7b6870]">Personalizing everything for you...</p>
       </section>
@@ -126,7 +126,7 @@ export default function OnboardingPage() {
           )}
           {plan === "free" && (
             <p className="text-xs text-[#b98fa1] mt-4">
-              Free trial: 7 days of exercises + Day 1 full meals.{" "}
+              Free trial: 7 days of desk exercises + full program preview.{" "}
               <Link href="/pricing" className="underline">
                 Upgrade anytime
               </Link>

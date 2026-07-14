@@ -1,5 +1,5 @@
 // ============================================================
-// Veronica Method PERSONALIZED PROGRAM ENGINE
+// DeskReset PERSONALIZED PROGRAM ENGINE
 // Builds unique daily plans based on quiz data, symptoms,
 // goals, fitness level, and program phase.
 // ============================================================
@@ -139,7 +139,7 @@ const EXERCISES: Exercise[] = [
     image: img("breathing.jpg"),
     start: "Sit or lie comfortably, one hand on chest, one on belly.",
     end: "Breathe deeply into belly for 4 counts, hold 4, exhale 6. Repeat.",
-    why: "Activates parasympathetic nervous system, reduces cortisol by up to 25%. Primary intervention for hot flash management per EMAS guidelines.",
+    why: "Activates parasympathetic nervous system, reduces cortisol by up to 25%. Primary intervention for stress management and pain reduction.",
     reps: "3 min", seconds: 180,
     category: "breathing", intensity: 1,
   },
@@ -184,7 +184,7 @@ const EXERCISES: Exercise[] = [
     image: img("cooling-breath.jpg"),
     start: "Sit comfortably. Curl tongue into a tube (or purse lips if you can't curl tongue).",
     end: "Inhale slowly through curled tongue — feel cool air. Close mouth, exhale through nose. Repeat 10 times.",
-    why: "Physically cools the body by 1-2°C. Specifically recommended for hot flash relief in integrative medicine. Immediate symptom reduction.",
+    why: "Physically cools the body by 1-2°C. Recommended for immediate stress and tension relief. Calms the nervous system rapidly.",
     reps: "10 breaths", seconds: 120,
     category: "breathing", intensity: 1,
   },
@@ -202,7 +202,7 @@ const EXERCISES: Exercise[] = [
     image: img("lions-breath.jpg"),
     start: "Kneel or sit. Inhale deeply through nose.",
     end: "Open mouth wide, stick tongue out toward chin, exhale forcefully with 'HAAA' sound. Eyes wide. Repeat 5 times.",
-    why: "Releases jaw tension (common in menopause), stretches facial muscles, and provides emotional release. Activates throat chakra and reduces tension headaches.",
+    why: "Releases jaw tension (common in desk workers who clench), stretches facial muscles, and provides emotional release. Reduces tension headaches.",
     reps: "5 breaths", seconds: 60,
     category: "breathing", intensity: 2,
   },
@@ -412,7 +412,7 @@ const EXERCISES: Exercise[] = [
     image: img("kegel-quick.jpg"),
     start: "Sit or stand comfortably with neutral spine.",
     end: "Contract pelvic floor quickly and firmly for 1 second, release fully. Repeat rapidly 10 times, rest 10 sec, do 3 sets.",
-    why: "Trains fast-twitch fibers that prevent leakage during coughing, sneezing, or laughing. Essential for stress urinary incontinence.",
+    why: "Trains fast-twitch fibers that prevent leakage during coughing, sneezing, or laughing. Strengthens core stability from the inside.",
     reps: "3 × 10 quick", seconds: 120,
     category: "pelvic", intensity: 2,
   },
@@ -430,7 +430,7 @@ const EXERCISES: Exercise[] = [
     image: img("knack.jpg"),
     start: "Stand or sit. Practice contracting pelvic floor just before a cough or sneeze.",
     end: "Squeeze pelvic floor firmly, then cough. Release after. Practice 5 times with voluntary cough.",
-    why: "The 'Knack' is the #1 evidence-based technique for preventing stress incontinence leaks. Trains automatic bracing reflex.",
+    why: "The 'Knack' technique trains automatic pelvic bracing. Strengthens deep core control and supports lower back stability.",
     reps: "5 practice coughs", seconds: 90,
     category: "pelvic", intensity: 1,
   },
@@ -477,7 +477,7 @@ const EXERCISES: Exercise[] = [
     image: img("wallposture.jpg"),
     start: "Stand with back against wall, heels 2 inches from wall.",
     end: "Press head, shoulders, and hips to wall. Tuck chin slightly. Hold.",
-    why: "Resets posture alignment, builds proprioceptive awareness of correct standing position. Corrects forward head posture common in menopause.",
+    why: "Resets posture alignment, builds proprioceptive awareness of correct standing position. Corrects forward head posture common in desk workers.",
     reps: "1 min hold", seconds: 90,
     category: "posture", intensity: 1,
   },
@@ -560,7 +560,7 @@ const EXERCISES: Exercise[] = [
     image: img("figure4.jpg"),
     start: "Lie on back. Cross right ankle over left knee (figure-4 shape).",
     end: "Pull left thigh toward chest until you feel deep stretch in right hip. Hold 30 sec. Switch sides.",
-    why: "Releases piriformis and deep hip rotators. Reduces sciatic-type pain and hip tightness common in perimenopause.",
+    why: "Releases piriformis and deep hip rotators. Reduces sciatic-type pain and hip tightness common in sedentary workers.",
     reps: "30 sec each side", seconds: 90,
     category: "cooldown", intensity: 1,
   },
@@ -775,7 +775,7 @@ const EXERCISES: Exercise[] = [
     image: img("9090hip.jpg"),
     start: "Sit on floor, both legs bent at 90°. Right leg in front (external rotation), left leg behind (internal rotation).",
     end: "Lift knees and switch to opposite position. Move slowly with control. Keep torso tall.",
-    why: "Improves hip internal and external rotation — movements that stiffen significantly during menopause. Reduces hip and knee pain.",
+    why: "Improves hip internal and external rotation — movements that stiffen significantly from prolonged sitting. Reduces hip and knee pain.",
     reps: "8 switches", seconds: 120,
     category: "mobility", intensity: 2,
   },
@@ -852,24 +852,27 @@ const EXERCISES: Exercise[] = [
 // ============================================================
 
 const SYMPTOM_FOCUS: Record<string, ExerciseCategory[]> = {
-  "Hot flashes":    ["breathing", "mobility", "cooldown"],
-  "Poor sleep":     ["breathing", "mobility", "cooldown", "balance"],
-  "Weight gain":    ["lower", "core", "upper", "balance"],
-  "Low energy":     ["lower", "core", "upper", "warmup", "breathing"],
-  "Joint pain":     ["mobility", "warmup", "balance", "cooldown"],
-  "Bloating":       ["mobility", "breathing", "core"],
-  "Back pain":      ["core", "mobility", "pelvic", "posture"],
-  "Mood swings":    ["breathing", "balance", "posture", "mobility", "lower"],
-  "Low confidence": ["posture", "upper", "core", "balance"],
-  "Incontinence":   ["pelvic", "core", "breathing", "lower"],
-  "Pelvic prolapse": ["pelvic", "core", "breathing", "posture"],
+  "Back pain":         ["core", "mobility", "posture", "cooldown"],
+  "Neck stiffness":   ["mobility", "posture", "warmup", "cooldown"],
+  "Shoulder tension":  ["mobility", "upper", "posture", "cooldown"],
+  "Wrist pain":       ["mobility", "warmup", "cooldown"],
+  "Eye strain":       ["breathing", "cooldown", "mobility"],
+  "Headaches":        ["breathing", "mobility", "cooldown", "posture"],
+  "Low energy":       ["lower", "core", "upper", "warmup", "breathing"],
+  "Poor posture":     ["posture", "upper", "core", "mobility"],
+  "Tight hips":       ["mobility", "lower", "cooldown", "warmup"],
+  "Stress":           ["breathing", "balance", "mobility", "cooldown"],
+  "Poor sleep":       ["breathing", "mobility", "cooldown", "balance"],
 };
 
 const GOAL_FOCUS: Record<string, ExerciseCategory[]> = {
-  fat_loss:  ["lower", "core", "upper", "balance"],
-  tone:      ["lower", "core", "upper", "pelvic"],
-  energy:    ["lower", "mobility", "balance", "upper"],
-  maintain:  ["mobility", "breathing", "balance", "core"],
+  posture:      ["posture", "upper", "core", "mobility"],
+  pain_relief:  ["mobility", "cooldown", "warmup", "core"],
+  energy:       ["lower", "mobility", "balance", "upper"],
+  prevent:      ["mobility", "posture", "core", "balance"],
+  fat_loss:     ["lower", "core", "upper", "balance"],
+  tone:         ["lower", "core", "upper", "posture"],
+  maintain:     ["mobility", "breathing", "balance", "core"],
 };
 
 // ============================================================
@@ -977,31 +980,31 @@ function buildTitle(
   const primarySymptom = symptoms[0];
 
   const symptomTitles: Record<string, string> = {
-    "Hot flashes":    "Cooling & Calm",
-    "Poor sleep":     "Sleep Recovery",
-    "Weight gain":    "Metabolism Boost",
-    "Low energy":     "Energy Activation",
-    "Joint pain":     "Joint Ease",
-    "Bloating":       "Digestive Flow",
-    "Back pain":      "Back Relief",
-    "Mood swings":    "Mood Balance",
-    "Low confidence": "Confidence Builder",
-    "Incontinence":   "Bladder Control",
-    "Pelvic prolapse": "Pelvic Support",
+    "Back pain":         "Back Relief",
+    "Neck stiffness":   "Neck Release",
+    "Shoulder tension":  "Shoulder Opening",
+    "Wrist pain":       "Wrist Recovery",
+    "Eye strain":       "Screen Break",
+    "Headaches":        "Tension Release",
+    "Low energy":       "Energy Activation",
+    "Poor posture":     "Posture Reset",
+    "Tight hips":       "Hip Opener",
+    "Stress":           "Stress Relief",
+    "Poor sleep":       "Sleep Recovery",
   };
 
   const symptomDescs: Record<string, string> = {
-    "Hot flashes":    "Breathing techniques and gentle movement to regulate body temperature and calm the nervous system.",
-    "Poor sleep":     "Evening-friendly exercises that prepare your body for deep, restorative sleep.",
-    "Weight gain":    "Metabolism-boosting strength work combined with movement that targets stubborn areas.",
-    "Low energy":     "Energizing movements that wake up your body without exhausting it.",
-    "Joint pain":     "Gentle mobility work that lubricates joints and reduces stiffness safely.",
-    "Bloating":       "Twists and breathing that support digestion and reduce abdominal discomfort.",
-    "Back pain":      "Core stabilization and mobility to relieve and prevent back pain.",
-    "Mood swings":    "Mindful movement and breathing to stabilize mood and reduce stress hormones.",
-    "Low confidence": "Posture-building and strength exercises that help you stand taller and feel powerful.",
-    "Incontinence":   "Evidence-based pelvic floor training with Knack technique and endurance holds to restore bladder control and prevent leakage.",
-    "Pelvic prolapse": "Hypopressive breathing, pelvic floor strengthening and gravity-assisted positions to support pelvic organs and reduce prolapse symptoms.",
+    "Back pain":         "Core stabilization, spine decompression and mobility to relieve and prevent back pain from sitting.",
+    "Neck stiffness":   "Gentle neck rotations, chin tucks and cervical mobility to release tension from screen work.",
+    "Shoulder tension":  "Shoulder rolls, chest openers and upper back stretches to counteract desk hunching.",
+    "Wrist pain":       "Wrist circles, tendon glides and stretches to prevent and relieve RSI and carpal tunnel symptoms.",
+    "Eye strain":       "Eye exercises, focus shifting and breathing to recover from extended screen time.",
+    "Headaches":        "Neck release, jaw relaxation and breathing techniques to relieve tension headaches.",
+    "Low energy":       "Energizing micro-movements that wake up your body without leaving your workspace.",
+    "Poor posture":     "Alignment training, wall checks and postural muscle activation for better desk posture.",
+    "Tight hips":       "Hip flexor stretches, seated openers and mobility work to counter prolonged sitting.",
+    "Stress":           "Breathing techniques, gentle movement and tension release to calm the nervous system.",
+    "Poor sleep":       "Evening-friendly exercises that prepare your body for deep, restorative sleep after screen-heavy days.",
   };
 
   const base = primarySymptom && symptomTitles[primarySymptom]
@@ -1076,10 +1079,11 @@ export function buildPlan(
   const warmups = pickExercises(["warmup"], [1], 1, daySeed, used);
   for (const e of warmups) { exercises.push(e); used.add(e.name); }
 
-  // 2. If poor sleep or hot flashes are severe, add breathing early
+  // 2. If stress or eye strain are severe, add breathing early
   if (
-    (symptoms.includes("Poor sleep") && sleep <= 4) ||
-    (symptoms.includes("Hot flashes") && (severity["Hot flashes"] || 3) >= 4)
+    (symptoms.includes("Stress") && (severity["Stress"] || 3) >= 4) ||
+    (symptoms.includes("Eye strain") && (severity["Eye strain"] || 3) >= 4) ||
+    (symptoms.includes("Poor sleep") && sleep <= 4)
   ) {
     const breathe = pickExercises(["breathing"], [1], 1, daySeed + 1, used);
     for (const e of breathe) { exercises.push(e); used.add(e.name); }
@@ -1244,7 +1248,7 @@ const REST_DAYS: RestDayContent[] = [
     title: "Gentle Reset",
     theme: "Stillness is not weakness — it's wisdom",
     meditation: {
-      title: "Cooling Breath (for hot flashes)",
+      title: "Cooling Breath (stress relief)",
       duration: "7 min",
       instructions: [
         "Sit tall. Curl your tongue into a tube (or purse lips if you can't).",

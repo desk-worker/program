@@ -63,7 +63,7 @@ export default function ShareButton({ text, url }: { text: string; url?: string 
               📘 Facebook
             </a>
             <a
-              href={`mailto:?subject=Check%20out%20Veronica%20Method&body=${encodedText}%20${encodedUrl}`}
+              href={`mailto:?subject=Check%20out%20DeskReset&body=${encodedText}%20${encodedUrl}`}
               onClick={() => setOpen(false)}
               className="flex items-center gap-3 px-4 py-3 text-sm text-[#6f5a62] hover:bg-[#fdf2f5] transition-colors"
             >

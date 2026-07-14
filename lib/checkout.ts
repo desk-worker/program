@@ -24,7 +24,7 @@ export const plans: Record<PlanType, PlanData> = {
     features: [
       "30-Day Program Access",
       "Daily guided plans",
-      "Sleep + hot flash support",
+      "Sleep + stress support",
       "Progress dashboard",
       "Smart daily sessions",
     ],

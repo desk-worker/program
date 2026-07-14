@@ -1,40 +1,40 @@
-const SITE_URL = "https://veronica-method.vercel.app";
+const SITE_URL = "https://desk-reset.vercel.app";
 
 const posts = [
   {
-    title: "Confidence & Posture in Midlife",
+    title: "Confidence & Posture for Desk Workers",
     slug: "confidence-posture-midlife",
-    description: "How posture exercises can rebuild confidence during menopause.",
+    description: "How posture exercises can rebuild confidence when you sit all day.",
     date: "2025-03-15",
   },
   {
-    title: "Exercises for Hot Flashes",
+    title: "5 Desk Exercises for Back Tension",
     slug: "exercises-for-hot-flashes",
-    description: "Evidence-based breathing and movement techniques to reduce hot flash frequency.",
+    description: "Quick movements you can do at your desk that decompress your spine and release tension.",
     date: "2025-03-10",
   },
   {
-    title: "Joint Pain & Menopause",
+    title: "Back Pain & Desk Work",
     slug: "joint-pain-menopause",
-    description: "Why joints hurt during menopause and gentle exercises that help.",
+    description: "Why your back hurts from sitting and gentle exercises that help.",
     date: "2025-03-05",
   },
   {
-    title: "Pelvic Floor for Beginners",
+    title: "Wrist Exercises for RSI Prevention",
     slug: "pelvic-floor-beginners",
-    description: "A gentle introduction to pelvic floor exercises for women over 40.",
+    description: "A gentle introduction to wrist and hand exercises for desk workers.",
     date: "2025-02-28",
   },
   {
-    title: "Sleep Better After 40",
+    title: "Sleep Better After Screen-Heavy Days",
     slug: "sleep-better-after-40",
-    description: "Evening routines and exercises that improve sleep quality during menopause.",
+    description: "Evening routines that counteract blue light and improve sleep quality.",
     date: "2025-02-20",
   },
   {
-    title: "Menopause Meal Plan on a Budget",
+    title: "Brain-Fuel Meals on a Budget",
     slug: "menopause-meal-plan-budget",
-    description: "Healthy eating for under €7/day during menopause.",
+    description: "Healthy eating for under €7/day that supports focus and energy.",
     date: "2025-02-15",
   },
 ];
@@ -56,9 +56,9 @@ export async function GET() {
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Veronica Method Blog</title>
+    <title>DeskReset Blog</title>
     <link>${SITE_URL}/blog</link>
-    <description>Evidence-based exercises, nutrition and wellness tips for women navigating menopause.</description>
+    <description>Evidence-based exercises, stretches and wellness tips for desk workers.</description>
     <language>en</language>
     <atom:link href="${SITE_URL}/feed.xml" rel="self" type="application/rss+xml"/>
     ${items}

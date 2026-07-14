@@ -79,7 +79,7 @@ export default function ResultsPage() {
           and manage {data.symptoms?.length ? data.symptoms[0].toLowerCase() : "hormonal balance"} effectively.
         </p>
         <div className="mt-6 flex justify-center">
-          <ShareButton text="I just got my personalized menopause wellness plan from Veronica Method! 🌸" url="https://veronica-method.vercel.app/quiz" />
+          <ShareButton text="I just got my personalized desk wellness plan from DeskReset! 🪑" url="https://desk-reset.vercel.app/quiz" />
         </div>
       </section>
 
@@ -314,13 +314,13 @@ function ExercisePreview({ symptoms, goal, time, age }: { symptoms: string[]; go
 function SupplementPreview({ symptoms }: { symptoms: string[] }) {
   const SUPPS = [
     { name: "Vitamin D3", dose: "2,000–4,000 IU", icon: "☀️", forAll: true, symptoms: [] as string[] },
-    { name: "Magnesium", dose: "300–400mg", icon: "🌙", forAll: true, symptoms: ["Poor sleep", "Joint pain"] },
-    { name: "Omega-3", dose: "1,000–2,000mg", icon: "🐟", forAll: true, symptoms: ["Joint pain", "Hot flashes"] },
-    { name: "Vitamin C", dose: "500–1,000mg", icon: "🍊", forAll: false, symptoms: ["Pelvic prolapse", "Incontinence", "Joint pain"] },
-    { name: "Collagen", dose: "10–15g", icon: "✨", forAll: false, symptoms: ["Pelvic prolapse", "Incontinence", "Joint pain"] },
-    { name: "Zinc", dose: "15–25mg", icon: "🛡️", forAll: false, symptoms: ["Incontinence", "Pelvic prolapse", "Low energy"] },
-    { name: "Ashwagandha", dose: "300–600mg", icon: "🌿", forAll: false, symptoms: ["Poor sleep", "Mood swings", "Hot flashes"] },
-    { name: "Probiotics", dose: "10–30B CFU", icon: "🦠", forAll: false, symptoms: ["Bloating", "Mood swings"] },
+    { name: "Magnesium", dose: "300–400mg", icon: "🌙", forAll: true, symptoms: ["Poor sleep", "Back pain", "Stress"] },
+    { name: "Omega-3", dose: "1,000–2,000mg", icon: "🐟", forAll: true, symptoms: ["Back pain", "Neck stiffness", "Eye strain"] },
+    { name: "Lutein", dose: "10mg", icon: "👁️", forAll: false, symptoms: ["Eye strain", "Headaches"] },
+    { name: "Curcumin", dose: "500–1,000mg", icon: "🟡", forAll: false, symptoms: ["Back pain", "Neck stiffness", "Wrist pain"] },
+    { name: "CoQ10", dose: "100–200mg", icon: "🔋", forAll: false, symptoms: ["Low energy", "Headaches"] },
+    { name: "Ashwagandha", dose: "300–600mg", icon: "🌿", forAll: false, symptoms: ["Stress", "Poor sleep", "Low energy"] },
+    { name: "Vitamin B Complex", dose: "1 capsule", icon: "⚡", forAll: false, symptoms: ["Low energy", "Stress", "Headaches"] },
   ];
 
   const relevant = SUPPS.filter((s) => s.forAll || s.symptoms.some((sym) => symptoms.includes(sym))).slice(0, 6);

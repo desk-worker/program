@@ -155,7 +155,7 @@ function LoginContent() {
                 localStorage.setItem("guestMode", "true");
                 if (!localStorage.getItem("quizData")) {
                   localStorage.setItem("quizData", JSON.stringify({
-                    symptoms: ["Hot flashes", "Poor sleep", "Joint pain"],
+                    symptoms: ["Back pain", "Neck stiffness", "Eye strain"],
                     goal: "tone",
                     activity: "light",
                     age: "48",

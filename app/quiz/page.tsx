@@ -20,6 +20,9 @@ type QuizData = {
   severity: Record<string, number>;
   confidence: number;
   sleep: number;
+  // Desk-specific
+  sittingHours: string;
+  screenHours: string;
 };
 
 export default function QuizPage() {
@@ -46,42 +49,43 @@ function QuizContent() {
 
   const [form, setForm] = useState<QuizData>({
     name: "",
-    age: "48",
-    height: "168",
-    weight: "72",
-    activity: "light",
-    goal: "tone",
-    time: "20 min",
+    age: "32",
+    height: "175",
+    weight: "78",
+    activity: "sedentary",
+    goal: "posture",
+    time: "15 min",
     symptoms: [],
     severity: {},
     confidence: 5,
-    sleep: 5,
+    sleep: 6,
+    sittingHours: "8",
+    screenHours: "8",
   });
 
-  const totalSteps = 7; // Povećali smo broj koraka za biometriju
+  const totalSteps = 7;
 
   const activityOptions = [
-    { id: "sedentary", label: "Sedentary", desc: "Office job, little exercise" },
-    { id: "light", label: "Lightly Active", desc: "1-3 days of light movement" },
-    { id: "moderate", label: "Moderately Active", desc: "3-5 days of exercise" },
-    { id: "active", label: "Very Active", desc: "6-7 days of intense sport" },
+    { id: "sedentary", label: "Sedentary", desc: "Desk job, no regular exercise" },
+    { id: "light", label: "Lightly Active", desc: "Desk job + 1-2 walks/week" },
+    { id: "moderate", label: "Moderately Active", desc: "Desk job + 3-4 workouts/week" },
+    { id: "active", label: "Very Active", desc: "Active job or daily exercise" },
   ];
 
   const goals = [
-    { id: "fat_loss", label: "Lose belly fat" },
-    { id: "tone", label: "Tone & Sculpt" },
-    { id: "energy", label: "Boost Energy" },
-    { id: "maintain", label: "Hormone Balance" },
+    { id: "posture", label: "Fix my posture" },
+    { id: "pain_relief", label: "Reduce pain & stiffness" },
+    { id: "energy", label: "Boost energy & focus" },
+    { id: "prevent", label: "Prevent future problems" },
   ];
 
   const symptomOptions = [
-    "Hot flashes", "Poor sleep", "Weight gain", "Low energy", 
-    "Joint pain", "Bloating", "Back pain", "Mood swings",
-    "Incontinence", "Pelvic prolapse"
+    "Back pain", "Neck stiffness", "Shoulder tension", "Wrist pain",
+    "Eye strain", "Headaches", "Low energy", "Poor posture",
+    "Tight hips", "Stress"
   ];
 
   function next() {
-    // Validacija (opciono, ali dobro za UX)
     if (step === 1 && (!form.age || !form.height || !form.weight)) return;
     
     if (step < totalSteps) {
@@ -143,7 +147,7 @@ function QuizContent() {
                 value={form.name}
                 onChange={(e) => setForm({...form, name: e.target.value})}
                 className="w-full p-4 rounded-2xl border border-[#f0e3e8] outline-none focus:border-[#d6a7b1]"
-                placeholder="e.g. Maria"
+                placeholder="e.g. Marko"
                 autoFocus
               />
             </div>
@@ -154,7 +158,7 @@ function QuizContent() {
                 value={form.age}
                 onChange={(e) => setForm({...form, age: e.target.value})}
                 className="w-full p-4 rounded-2xl border border-[#f0e3e8] outline-none focus:border-[#d6a7b1]"
-                placeholder="e.g. 48"
+                placeholder="e.g. 32"
               />
             </div>
             <div className="grid grid-cols-2 gap-4">
@@ -165,7 +169,7 @@ function QuizContent() {
                   value={form.height}
                   onChange={(e) => setForm({...form, height: e.target.value})}
                   className="w-full p-4 rounded-2xl border border-[#f0e3e8] outline-none focus:border-[#d6a7b1]"
-                  placeholder="168"
+                  placeholder="175"
                 />
               </div>
               <div>
@@ -175,7 +179,7 @@ function QuizContent() {
                   value={form.weight}
                   onChange={(e) => setForm({...form, weight: e.target.value})}
                   className="w-full p-4 rounded-2xl border border-[#f0e3e8] outline-none focus:border-[#d6a7b1]"
-                  placeholder="72"
+                  placeholder="78"
                 />
               </div>
             </div>
@@ -183,23 +187,52 @@ function QuizContent() {
         </section>
       )}
 
-      {/* STEP 2: ACTIVITY LEVEL */}
+      {/* STEP 2: DESK HABITS */}
       {step === 2 && (
         <section className="soft-card p-8 animate-in fade-in">
-          <h2 className="text-3xl text-[#4a3f44] mb-8">How active are you?</h2>
-          <div className="grid gap-4">
-            {activityOptions.map((opt) => (
-              <button
-                key={opt.id}
-                onClick={() => setForm({ ...form, activity: opt.id })}
-                className={`p-6 rounded-3xl border text-left transition-all ${
-                  form.activity === opt.id ? "bg-[#fdf2f5] border-[#d6a7b1] shadow-sm" : "bg-white border-[#f0e3e8]"
-                }`}
-              >
-                <div className="font-semibold text-[#4a3f44]">{opt.label}</div>
-                <div className="text-sm text-[#7b6870]">{opt.desc}</div>
-              </button>
-            ))}
+          <h2 className="text-3xl text-[#4a3f44] mb-8">Your desk habits</h2>
+          <div className="grid gap-6">
+            <div>
+              <label className="block text-sm text-[#b98fa1] mb-2 font-bold uppercase tracking-widest">Hours sitting per day</label>
+              <div className="flex gap-3">
+                {["4-5", "6-7", "8", "9-10", "10+"].map(h => (
+                  <button key={h} onClick={() => setForm({...form, sittingHours: h})}
+                    className={`flex-1 py-3 rounded-xl border text-sm ${form.sittingHours === h ? "bg-[#a8687a] text-white border-[#a8687a]" : "bg-white text-[#5a4550] border-[#f0e3e8]"}`}
+                  >
+                    {h}h
+                  </button>
+                ))}
+              </div>
+            </div>
+            <div>
+              <label className="block text-sm text-[#b98fa1] mb-2 font-bold uppercase tracking-widest">Hours on screen per day</label>
+              <div className="flex gap-3">
+                {["4-5", "6-7", "8", "9-10", "10+"].map(h => (
+                  <button key={h} onClick={() => setForm({...form, screenHours: h})}
+                    className={`flex-1 py-3 rounded-xl border text-sm ${form.screenHours === h ? "bg-[#a8687a] text-white border-[#a8687a]" : "bg-white text-[#5a4550] border-[#f0e3e8]"}`}
+                  >
+                    {h}h
+                  </button>
+                ))}
+              </div>
+            </div>
+            <div>
+              <p className="text-sm text-[#b98fa1] mb-3 font-bold uppercase tracking-widest">Activity Level</p>
+              <div className="grid gap-3">
+                {activityOptions.map((opt) => (
+                  <button
+                    key={opt.id}
+                    onClick={() => setForm({ ...form, activity: opt.id })}
+                    className={`p-5 rounded-2xl border text-left transition-all ${
+                      form.activity === opt.id ? "bg-[#fdf2f5] border-[#d6a7b1] shadow-sm" : "bg-white border-[#f0e3e8]"
+                    }`}
+                  >
+                    <div className="font-semibold text-[#4a3f44]">{opt.label}</div>
+                    <div className="text-sm text-[#7b6870]">{opt.desc}</div>
+                  </button>
+                ))}
+              </div>
+            </div>
           </div>
         </section>
       )}
@@ -227,7 +260,8 @@ function QuizContent() {
       {/* STEP 4: SYMPTOMS (Multi-select) */}
       {step === 4 && (
         <section className="soft-card p-8 animate-in fade-in">
-          <h2 className="text-3xl text-[#4a3f44] mb-8">What are you feeling?</h2>
+          <h2 className="text-3xl text-[#4a3f44] mb-4">What problems do you experience?</h2>
+          <p className="text-sm text-[#7b6870] mb-6">Select all that apply — we&apos;ll customize your program based on these.</p>
           <div className="grid md:grid-cols-2 gap-3">
             {symptomOptions.map((s) => (
               <button
@@ -237,7 +271,7 @@ function QuizContent() {
                   form.symptoms.includes(s) ? "bg-[#fdf2f5] border-[#d6a7b1]" : "bg-white border-[#f0e3e8]"
                 }`}
               >
-                {form.symptoms.includes(s) ? "✨ " : ""}{s}
+                {form.symptoms.includes(s) ? "✓ " : ""}{s}
               </button>
             ))}
           </div>
@@ -247,38 +281,46 @@ function QuizContent() {
       {/* STEP 5: INTENSITY */}
       {step === 5 && (
         <section className="soft-card p-8 animate-in fade-in">
-          <h2 className="text-3xl text-[#4a3f44] mb-8">Symptom Intensity</h2>
-          <div className="space-y-8">
-            {form.symptoms.map((s) => (
-              <div key={s}>
-                <div className="flex justify-between text-sm mb-2 font-bold text-[#4a3f44] uppercase tracking-widest">
-                  <span>{s}</span>
-                  <span>{form.severity[s]}/5</span>
+          <h2 className="text-3xl text-[#4a3f44] mb-8">How severe are these issues?</h2>
+          {form.symptoms.length === 0 ? (
+            <p className="text-[#7b6870]">No symptoms selected. Go back and select at least one.</p>
+          ) : (
+            <div className="space-y-8">
+              {form.symptoms.map((s) => (
+                <div key={s}>
+                  <div className="flex justify-between text-sm mb-2 font-bold text-[#4a3f44] uppercase tracking-widest">
+                    <span>{s}</span>
+                    <span>{form.severity[s]}/5</span>
+                  </div>
+                  <input
+                    type="range" min="1" max="5"
+                    value={form.severity[s] || 3}
+                    onChange={(e) => setForm({
+                      ...form,
+                      severity: { ...form.severity, [s]: Number(e.target.value) }
+                    })}
+                    className="w-full accent-[#d6a7b1]"
+                  />
+                  <div className="flex justify-between text-[10px] text-[#7b6870] mt-1">
+                    <span>Mild</span>
+                    <span>Severe</span>
+                  </div>
                 </div>
-                <input
-                  type="range" min="1" max="5"
-                  value={form.severity[s] || 3}
-                  onChange={(e) => setForm({
-                    ...form,
-                    severity: { ...form.severity, [s]: Number(e.target.value) }
-                  })}
-                  className="w-full accent-[#d6a7b1]"
-                />
-              </div>
-            ))}
-          </div>
+              ))}
+            </div>
+          )}
         </section>
       )}
 
       {/* STEP 6: TIME & LIFESTYLE */}
       {step === 6 && (
         <section className="soft-card p-8 animate-in fade-in">
-          <h2 className="text-3xl text-[#4a3f44] mb-8">Lifestyle Snapshot</h2>
+          <h2 className="text-3xl text-[#4a3f44] mb-8">Your daily routine</h2>
           <div className="space-y-8">
             <div>
-              <p className="mb-4 text-[#5a4550]">Training time available per day?</p>
+              <p className="mb-4 text-[#5a4550]">How much time can you dedicate to exercises?</p>
               <div className="flex gap-4">
-                {["10 min", "20 min", "30 min"].map(t => (
+                {["5 min", "10 min", "15 min", "20 min"].map(t => (
                   <button key={t} onClick={() => setForm({...form, time: t})}
                     className={`flex-1 py-3 rounded-xl border ${form.time === t ? "bg-[#a8687a] text-white border-[#a8687a]" : "bg-white text-[#5a4550] border-[#f0e3e8]"}`}
                   >
@@ -286,17 +328,22 @@ function QuizContent() {
                   </button>
                 ))}
               </div>
+              <p className="text-[10px] text-[#7b6870] mt-2">This can be split into micro-breaks throughout your workday.</p>
             </div>
             <div>
               <p className="mb-2 text-[#5a4550]">Sleep Quality ({form.sleep}/10)</p>
               <input type="range" min="1" max="10" value={form.sleep} onChange={(e) => setForm({...form, sleep: Number(e.target.value)})} className="w-full accent-[#a8687a]" />
+              <div className="flex justify-between text-[10px] text-[#7b6870] mt-1">
+                <span>Terrible</span>
+                <span>Great</span>
+              </div>
             </div>
             <div>
-              <p className="mb-2 text-[#5a4550]">Body Confidence ({form.confidence}/10)</p>
+              <p className="mb-2 text-[#5a4550]">Overall Physical Comfort ({form.confidence}/10)</p>
               <input type="range" min="1" max="10" value={form.confidence} onChange={(e) => setForm({...form, confidence: Number(e.target.value)})} className="w-full accent-[#a8687a]" />
               <div className="flex justify-between text-[10px] text-[#7b6870] mt-1">
-                <span>Very low</span>
-                <span>Very confident</span>
+                <span>Always in pain</span>
+                <span>Feeling great</span>
               </div>
             </div>
           </div>
@@ -306,10 +353,10 @@ function QuizContent() {
       {/* STEP 7: FINAL (Confirmation) */}
       {step === 7 && (
         <section className="soft-card p-10 text-center animate-in zoom-in-95">
-          <div className="text-6xl mb-6">🥗</div>
-          <h2 className="text-3xl text-[#4a3f44] mb-4">Almost there!</h2>
+          <div className="text-6xl mb-6">🪑</div>
+          <h2 className="text-3xl text-[#4a3f44] mb-4">Your plan is ready!</h2>
           <p className="text-[#7b6870] max-w-sm mx-auto mb-8">
-            We've calculated your metabolic rate and budget-friendly hormone menu. Ready to see your dashboard?
+            We&apos;ve built a personalized desk wellness program based on your habits, pain points, and schedule. Ready to see your dashboard?
           </p>
         </section>
       )}

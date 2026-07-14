@@ -10,20 +10,20 @@ import { useMemo } from "react";
 
 const FAQ_DATA = [
   {
-    question: "Is this program safe for women over 50?",
-    answer: "Yes. Every exercise starts gentle (Foundation phase) and progresses gradually. The program is designed specifically for women 40-65+ experiencing menopause symptoms. Always consult your doctor before starting any new exercise program.",
+    question: "Is this program suitable for all desk workers?",
+    answer: "Yes. Whether you're a programmer, designer, accountant, or remote worker — if you sit 4+ hours a day at a computer, this program is designed for you. All exercises start gentle and progress gradually.",
   },
   {
     question: "Do I need any equipment?",
-    answer: "No equipment needed. All exercises use your body weight and common household items like a chair or wall. You can do everything at home in a small space.",
+    answer: "No equipment needed. All exercises use your body weight and things already at your desk — your chair, desk edge, or a wall. You can do everything at your workstation or in a small space nearby.",
   },
   {
     question: "How much time do I need per day?",
-    answer: "Sessions range from 10 to 30 minutes depending on your preference. You choose your daily time commitment during the assessment, and the program adapts accordingly.",
+    answer: "Micro-sessions range from 5 to 20 minutes depending on your preference. You can split them into 2-3 minute breaks throughout the day or do one focused session. The program adapts to your schedule.",
   },
   {
-    question: "Are the meal plans really under €7 per day?",
-    answer: "Yes. All recipes use affordable, widely available ingredients. The average daily cost is €5-7 depending on your location. Shopping lists are auto-generated and organized by category to save time.",
+    question: "Can I do these exercises at the office without looking weird?",
+    answer: "Yes. Most exercises are subtle — neck stretches, wrist rotations, seated hip openers, posture resets. They're designed to be done discreetly at your desk or during a coffee break.",
   },
   {
     question: "What if I miss a day?",
@@ -31,27 +31,27 @@ const FAQ_DATA = [
   },
   {
     question: "Is this a subscription or one-time payment?",
-    answer: "One-time payment. The Glow plan (€29) gives you 30 days of full access, and the Elite plan (€79) gives you 90 days. No recurring charges, no hidden fees.",
+    answer: "One-time payment. The Pro plan (€29) gives you 30 days of full access, and the Elite plan (€79) gives you 90 days. No recurring charges, no hidden fees.",
   },
   {
     question: "Can I try it for free first?",
-    answer: "Yes. The free plan includes 7 days of exercises, Day 1 full meal plan with recipes, supplement guide preview, and progress tracking. No credit card required.",
+    answer: "Yes. The free plan includes 7 days of exercises, ergonomic assessment, supplement guide preview, and progress tracking. No credit card required.",
   },
   {
-    question: "Will this help with hot flashes and sleep problems?",
-    answer: "The program includes specific breathing techniques for hot flash relief and evening wind-down routines for better sleep. Many users report improvements within the first two weeks, though individual results vary.",
+    question: "Will this help with my back pain and neck stiffness?",
+    answer: "The program includes targeted mobility routines for spine decompression, neck release, and shoulder opening. Many users report noticeable improvement within the first week, though individual results vary.",
   },
 ];
 
 export default function HomePage() {
   const { t } = useTranslation();
 
-  // Sample plan for preview (Day 1, common symptoms)
+  // Sample plan for preview (Day 1, common desk worker symptoms)
   const samplePlan = useMemo(() => buildPlan(1, {
-    symptoms: ["Hot flashes", "Poor sleep", "Joint pain"],
+    symptoms: ["Back pain", "Neck stiffness", "Eye strain"],
     goal: "tone",
-    time: "20 min",
-    age: 48,
+    time: "15 min",
+    age: 32,
   }), []);
 
   return (
@@ -61,27 +61,27 @@ export default function HomePage() {
         <div className="space-y-3">
           <div className="space-y-1.5">
             <p className="uppercase tracking-[0.2em] text-[10px] font-bold text-[#d8a7b5] bg-[#fdf2f5]/60 w-fit px-3 py-1 rounded-full">
-              {t("Menopause Wellness for Women 40+")}
+              {t("Wellness for Desk Workers")}
             </p>
 
             <h1 className="text-4xl md:text-[52px] leading-[1.08] text-[#4a3f44] tracking-tight">
-              {t("Feel Balanced.")}
+              {t("Undo the Damage.")}
               <br />
-              <span className="italic font-light text-[#d8a7b5]">{t("Move Gracefully.")}</span>
+              <span className="italic font-light text-[#d8a7b5]">{t("Move Better.")}</span>
               <br />
-              {t("Glow Again.")}
+              {t("Feel Reset.")}
             </h1>
 
             <p className="text-base text-[#7b6870] max-w-xl leading-relaxed">
-              The complete menopause wellness system: <strong className="text-[#4a3f44]">personalized exercises</strong>,{" "}
-              <strong className="text-[#4a3f44]">budget meal plans under €7/day</strong>,{" "}
-              <strong className="text-[#4a3f44]">supplement guidance</strong> and daily support for hot flashes, sleep, joint pain and confidence.
+              The complete desk wellness system: <strong className="text-[#4a3f44]">posture exercises</strong>,{" "}
+              <strong className="text-[#4a3f44]">stretch routines you can do at your desk</strong>,{" "}
+              <strong className="text-[#4a3f44]">ergonomic guidance</strong> and daily support for back pain, neck stiffness, wrist health and eye strain.
             </p>
           </div>
 
           <div className="flex flex-wrap gap-3">
             <Link href="/quiz" className="btn-primary">{t("Start Free Plan")}</Link>
-            <Link href="/pricing" className="btn-outline">{t("View Membership")}</Link>
+            <Link href="/pricing" className="btn-outline">{t("View Plans")}</Link>
           </div>
 
           <div className="flex items-center gap-2 pt-1 opacity-80">
@@ -91,7 +91,7 @@ export default function HomePage() {
               ))}
             </div>
             <p className="text-[11px] italic text-[#7b6870]">
-              {t("Trusted by women building strength through midlife.")}
+              {t("Trusted by desk workers reclaiming their health.")}
             </p>
           </div>
         </div>
@@ -103,12 +103,12 @@ export default function HomePage() {
           </h2>
           <div className="space-y-2">
             {[
-              { icon: "🧘‍♀️", text: "Daily exercise sessions (10-30 min, no equipment)" },
-              { icon: "🥗", text: "Personalized meal plans under €7/day" },
-              { icon: "💊", text: "Supplement guide: vitamins, minerals & doses" },
-              { icon: "😴", text: "Sleep & hot flash recovery routines" },
+              { icon: "🪑", text: "Daily desk exercises (5-20 min, no equipment)" },
+              { icon: "🧘", text: "Posture correction & spine decompression" },
+              { icon: "👁️", text: "Eye strain relief & screen break routines" },
+              { icon: "🖐️", text: "Wrist & hand exercises (RSI prevention)" },
               { icon: "📊", text: "Progress tracking with weekly reports" },
-              { icon: "🛒", text: "Auto-generated shopping lists" },
+              { icon: "⏰", text: "Smart break reminders throughout your workday" },
             ].map((item) => (
               <div key={item.text} className="flex items-center gap-2.5 text-sm text-[#4a3f44]">
                 <span className="text-base shrink-0">{item.icon}</span>
@@ -122,37 +122,37 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* WHAT IS Veronica Method - Clear value proposition */}
+      {/* WHAT IS DeskReset - Clear value proposition */}
       <section className="max-w-7xl mx-auto py-6">
         <div className="soft-card p-6 md:p-8">
           <h2 className="text-3xl text-center text-[#4a3f44] mb-2 italic">
-            Built Specifically for Menopause
+            Built Specifically for Desk Workers
           </h2>
           <p className="text-center text-sm text-[#7b6870] mb-6 max-w-2xl mx-auto">
-            Every exercise, meal and supplement recommendation is designed for the hormonal changes women experience after 40.
+            Every exercise and routine is designed for people who spend most of their day sitting at a computer.
           </p>
 
           <div className="grid md:grid-cols-4 gap-4">
             {[
               {
-                icon: "🧘‍♀️",
-                title: "Smart Exercises",
-                points: ["Tailored to your symptoms", "Progressive 4-phase system", "Gentle start, real results", "No equipment needed"],
+                icon: "🪑",
+                title: "Desk Exercises",
+                points: ["Tailored to your pain points", "Progressive difficulty system", "Discreet enough for office", "No equipment needed"],
               },
               {
-                icon: "🥗",
-                title: "Budget Nutrition",
-                points: ["Full meal plans under €7/day", "32+ hormone-friendly recipes", "Ingredients & prep steps", "Printable shopping lists"],
+                icon: "🧍",
+                title: "Posture Fix",
+                points: ["Spine decompression", "Shoulder opening routines", "Hip flexor release", "Core activation"],
               },
               {
-                icon: "💊",
-                title: "Supplement Guide",
-                points: ["Vitamins for hormone balance", "Minerals for bone & joints", "Exact daily doses", "Budget-friendly brands"],
+                icon: "👁️",
+                title: "Screen Recovery",
+                points: ["20-20-20 eye exercises", "Blue light recovery", "Neck & jaw release", "Headache prevention"],
               },
               {
                 icon: "📈",
                 title: "Track & Improve",
-                points: ["Daily check-ins", "Sleep & energy graphs", "Achievement badges", "Weekly progress reports"],
+                points: ["Daily check-ins", "Pain & energy tracking", "Achievement badges", "Weekly progress reports"],
               },
             ].map((col) => (
               <div key={col.title} className="text-center">
@@ -171,23 +171,23 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* MENOPAUSE SYMPTOMS WE TARGET */}
+      {/* SYMPTOMS WE TARGET */}
       <section className="max-w-7xl mx-auto py-4">
         <h2 className="text-3xl text-center text-[#4a3f44] mb-5 italic">
-          We Help With These Symptoms
+          Common Desk Worker Problems We Solve
         </h2>
         <div className="grid grid-cols-2 md:grid-cols-5 gap-3">
           {[
-            { symptom: "Hot Flashes", icon: "🌡️", desc: "Cooling exercises & breathing techniques" },
-            { symptom: "Poor Sleep", icon: "😴", desc: "Evening routines & wind-down sequences" },
-            { symptom: "Weight Gain", icon: "⚖️", desc: "Metabolism-boosting movement & meals" },
-            { symptom: "Joint Pain", icon: "🦴", desc: "Gentle mobility & anti-inflammatory food" },
-            { symptom: "Low Energy", icon: "⚡", desc: "Energizing exercises & nutrition" },
-            { symptom: "Mood Swings", icon: "🧠", desc: "Breathing, balance & mood-lifting meals" },
-            { symptom: "Bloating", icon: "🫧", desc: "Gut-friendly meals & digestive movement" },
-            { symptom: "Low Confidence", icon: "💪", desc: "Posture training & strength building" },
-            { symptom: "Incontinence", icon: "💧", desc: "Pelvic floor training & Knack technique" },
-            { symptom: "Pelvic Prolapse", icon: "🩺", desc: "Hypopressive exercises & organ support" },
+            { symptom: "Back Pain", icon: "🔙", desc: "Spine decompression & core strengthening" },
+            { symptom: "Neck Stiffness", icon: "🦒", desc: "Neck release & cervical mobility" },
+            { symptom: "Wrist Pain", icon: "🖐️", desc: "RSI prevention & carpal tunnel exercises" },
+            { symptom: "Eye Strain", icon: "👁️", desc: "Screen breaks & eye muscle exercises" },
+            { symptom: "Low Energy", icon: "⚡", desc: "Energizing micro-movements & breathing" },
+            { symptom: "Shoulder Tension", icon: "💪", desc: "Shoulder rolls & upper back opening" },
+            { symptom: "Headaches", icon: "🤕", desc: "Tension release & jaw relaxation" },
+            { symptom: "Poor Posture", icon: "🧍", desc: "Alignment training & awareness cues" },
+            { symptom: "Tight Hips", icon: "🦵", desc: "Hip flexor stretches & seated openers" },
+            { symptom: "Stress", icon: "🧠", desc: "Breathing techniques & micro-meditations" },
           ].map((s) => (
             <div key={s.symptom} className="soft-card p-4 text-center hover:border-[#d8a7b5] transition-colors">
               <div className="text-2xl mb-1">{s.icon}</div>
@@ -246,12 +246,12 @@ export default function HomePage() {
           {/* Why it works */}
           <div className="p-4 rounded-xl bg-[#fdf2f5]/50 border border-[#f0e3e8] mb-5">
             <p className="text-xs text-[#6f5a62] leading-relaxed">
-              <strong className="text-[#4a3f44]">Why this combination?</strong> This plan starts with a warm-up to prepare your joints, includes breathing exercises for hot flash relief, mobility work for joint pain, and ends with a calming cool-down for better sleep. Every session is built around your specific symptoms.
+              <strong className="text-[#4a3f44]">Why this combination?</strong> This plan starts with gentle mobility to wake up stiff joints, includes posture resets for your spine, targeted stretches for your neck and shoulders, and ends with breathing exercises to reduce stress. Every session is built around your specific problem areas.
             </p>
           </div>
 
           <div className="text-center">
-            <p className="text-xs text-[#7b6870] mb-3">Take the assessment to get a plan personalized for <em>your</em> symptoms, age and goals.</p>
+            <p className="text-xs text-[#7b6870] mb-3">Take the assessment to get a plan personalized for <em>your</em> pain points, schedule and goals.</p>
             <Link href="/quiz" className="btn-primary px-8 py-3 text-sm">
               Get My Personalized Plan — Free
             </Link>
@@ -265,7 +265,7 @@ export default function HomePage() {
           <div className="flex flex-col md:flex-row md:items-center justify-between mb-5 gap-3">
             <div>
               <p className="uppercase tracking-[0.2em] text-[10px] font-bold text-[#d8a7b5] mb-1">Included In Your Plan</p>
-              <h2 className="text-3xl text-[#4a3f44] italic">Menopause Supplement Guide</h2>
+              <h2 className="text-3xl text-[#4a3f44] italic">Desk Worker Supplement Guide</h2>
             </div>
             <Link href="/quiz" className="btn-outline text-sm shrink-0">Get My Personalized Doses</Link>
           </div>
@@ -275,37 +275,37 @@ export default function HomePage() {
               {
                 name: "Vitamin D3",
                 dose: "2,000-4,000 IU/day",
-                why: "Bone density drops sharply during menopause. D3 is essential for calcium absorption.",
+                why: "Essential for indoor workers who get limited sunlight. Supports bone health, mood, and immune function.",
                 icon: "☀️",
               },
               {
                 name: "Magnesium Glycinate",
                 dose: "300-400mg before bed",
-                why: "Improves sleep quality, reduces muscle cramps and supports 300+ enzyme reactions.",
+                why: "Relaxes tense muscles, reduces cramps from sitting, improves sleep quality after screen-heavy days.",
                 icon: "🌙",
               },
               {
                 name: "Omega-3 (EPA/DHA)",
                 dose: "1,000-2,000mg/day",
-                why: "Reduces joint inflammation, supports brain function and heart health.",
+                why: "Reduces joint inflammation from sedentary posture, supports brain function and eye health.",
                 icon: "🐟",
               },
               {
-                name: "Calcium",
-                dose: "500-600mg/day",
-                why: "Prevents bone loss. Best absorbed in smaller doses with food.",
-                icon: "🦴",
+                name: "Lutein + Zeaxanthin",
+                dose: "10mg + 2mg/day",
+                why: "Protects eyes from blue light damage. Reduces eye fatigue and supports macular health for heavy screen users.",
+                icon: "👁️",
               },
               {
                 name: "Vitamin B Complex",
                 dose: "1 capsule/day",
-                why: "Supports energy production, mood regulation and nervous system health.",
+                why: "Supports energy production, reduces brain fog, helps nervous system health during long focus sessions.",
                 icon: "⚡",
               },
               {
                 name: "Ashwagandha",
                 dose: "300-600mg/day",
-                why: "Adaptogen that reduces cortisol, improves sleep and balances stress hormones.",
+                why: "Adaptogen that reduces cortisol from work stress, improves focus and balances energy throughout the day.",
                 icon: "🌿",
               },
             ].map((supp) => (
@@ -333,16 +333,16 @@ export default function HomePage() {
           <div className="grid md:grid-cols-3 gap-4">
             <div className="p-4 rounded-xl bg-red-50/50 border border-red-100 text-center">
               <p className="text-xs text-red-400 uppercase font-bold tracking-widest mb-1">Without Us</p>
-              <p className="text-2xl font-light text-red-500 line-through">€180+/mo</p>
-              <p className="text-[10px] text-red-400 mt-1">Gym + nutritionist + supplements advice</p>
+              <p className="text-2xl font-light text-red-500 line-through">€150+/mo</p>
+              <p className="text-[10px] text-red-400 mt-1">Physio + ergonomic consult + massage</p>
             </div>
             <div className="p-4 rounded-xl bg-[#fdf2f5] border-2 border-[#d8a7b5] text-center">
-              <p className="text-xs text-[#d8a7b5] uppercase font-bold tracking-widest mb-1">Veronica Glow</p>
+              <p className="text-xs text-[#d8a7b5] uppercase font-bold tracking-widest mb-1">DeskReset Pro</p>
               <p className="text-2xl font-light text-[#4a3f44]">€29 <span className="text-sm">one-time</span></p>
               <p className="text-[10px] text-[#7b6870] mt-1">30 days of everything included</p>
             </div>
             <div className="p-4 rounded-xl bg-[#fdf2f5] border border-[#f0e3e8] text-center">
-              <p className="text-xs text-[#d8a7b5] uppercase font-bold tracking-widest mb-1">Veronica Elite</p>
+              <p className="text-xs text-[#d8a7b5] uppercase font-bold tracking-widest mb-1">DeskReset Elite</p>
               <p className="text-2xl font-light text-[#4a3f44]">€79 <span className="text-sm">one-time</span></p>
               <p className="text-[10px] text-[#7b6870] mt-1">90 days + advanced features</p>
             </div>
@@ -353,45 +353,45 @@ export default function HomePage() {
       {/* TESTIMONIALS */}
       <section className="max-w-5xl mx-auto py-6">
         <h2 className="text-3xl text-center text-[#4a3f44] mb-6 italic">
-          What Women Are Saying
+          What Desk Workers Are Saying
         </h2>
         <div className="grid md:grid-cols-3 gap-4">
           {[
             {
-              name: "Maria, 52",
-              text: "After 2 weeks my hot flashes reduced significantly. The breathing exercises before bed changed my sleep completely.",
-              result: "Sleep improved from 4/10 to 8/10",
-              emoji: "😴",
+              name: "Marko, 34 — Developer",
+              text: "After 2 weeks my lower back pain is almost gone. The 5-minute desk stretches between coding sessions are a game changer.",
+              result: "Back pain gone by Day 14",
+              emoji: "💻",
             },
             {
-              name: "Sandra, 47",
-              text: "I was skeptical about budget meals being tasty, but my family loves them too. We save €80/month on groceries now.",
-              result: "Saving €80/month on food",
-              emoji: "🥗",
+              name: "Ana, 28 — Designer",
+              text: "My wrists were killing me from mouse work. The RSI prevention exercises saved me from having to see a physio.",
+              result: "Wrist pain eliminated",
+              emoji: "🖐️",
             },
             {
-              name: "Jelena, 55",
-              text: "The joint pain exercises are gentle but effective. I can walk up stairs without wincing for the first time in years.",
-              result: "Joint pain reduced by Day 14",
-              emoji: "🦴",
+              name: "Stefan, 41 — Accountant",
+              text: "I sit 10 hours a day. The posture resets are subtle enough to do at the office. My neck doesn't crack anymore.",
+              result: "Neck stiffness reduced by 80%",
+              emoji: "🧍",
             },
             {
-              name: "Ana, 49",
-              text: "I love that it's only 20 minutes. No gym, no equipment. I do it in my living room before the kids wake up.",
-              result: "Consistent for 30 days straight",
-              emoji: "🧘‍♀️",
+              name: "Jelena, 29 — PM",
+              text: "Love that it's only 10 minutes. I do it between meetings. My energy levels are way up in the afternoon.",
+              result: "Afternoon energy doubled",
+              emoji: "⚡",
             },
             {
-              name: "Dragana, 51",
-              text: "The supplement guide alone was worth it. My doctor confirmed the doses are appropriate. I feel more energetic.",
-              result: "Energy up from 3/10 to 7/10",
-              emoji: "💊",
+              name: "Nikola, 37 — Remote Worker",
+              text: "The eye strain exercises are brilliant. No more headaches at the end of the day. Simple but so effective.",
+              result: "Zero headaches since Week 2",
+              emoji: "👁️",
             },
             {
-              name: "Ivana, 44",
-              text: "Started with zero confidence about exercise. The Foundation phase was so gentle I actually stuck with it. Now I'm in Build phase!",
-              result: "Completed Foundation + Build phases",
-              emoji: "💪",
+              name: "Ivana, 31 — Writer",
+              text: "Started with terrible posture — hunched shoulders, forward head. After 30 days I stand taller and my confidence is up.",
+              result: "Posture visibly improved",
+              emoji: "🧘",
             },
           ].map((t) => (
             <div key={t.name} className="soft-card p-5">
@@ -441,12 +441,12 @@ export default function HomePage() {
         <div className="soft-card p-5 md:p-8">
           <h2 className="text-xl md:text-2xl text-[#4a3f44] mb-2 text-center md:text-left">Get the App</h2>
           <p className="text-xs md:text-sm text-[#5a4550] mb-4 text-center md:text-left">
-            Use it like a native app — offline support, reminders, quick access.
+            Use it like a native app — break reminders, offline support, quick access from your phone.
           </p>
           <div className="flex flex-col md:flex-row items-center gap-5">
             <div className="flex flex-col gap-2 w-full md:w-auto">
               <a
-                href="/menopause-program.apk"
+                href="/desk-reset.apk"
                 download
                 className="btn-primary px-5 py-2.5 text-xs text-center w-full md:w-auto"
               >
@@ -459,7 +459,7 @@ export default function HomePage() {
             <div className="hidden md:block shrink-0 text-center">
               <div className="inline-block p-2 bg-white rounded-xl border border-[#f0e3e8]">
                 <img
-                  src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://veronica-method.vercel.app/download&color=6b3a4d&bgcolor=ffffff"
+                  src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://desk-reset.vercel.app/download&color=2563eb&bgcolor=ffffff"
                   alt="Scan to download"
                   width={120}
                   height={120}
@@ -476,10 +476,10 @@ export default function HomePage() {
       <section className="max-w-4xl mx-auto px-6 pb-10">
         <div className="soft-card p-8 text-center border-[#d8a7b5]/20">
           <h2 className="text-3xl md:text-4xl mb-3 text-[#4a3f44] tracking-tight leading-tight">
-            {t("Your Next Chapter")} {t("Can Feel")} <span className="italic text-[#d8a7b5]">{t("Amazing")}</span>
+            {t("Your Body Deserves")} {t("A")} <span className="italic text-[#d8a7b5]">{t("Reset")}</span>
           </h2>
           <p className="text-sm text-[#7b6870] mb-5 max-w-md mx-auto">
-            Take our free 2-minute assessment. Get personalized exercises, meals, supplements and a complete wellness plan.
+            Take our free 2-minute assessment. Get personalized desk exercises, posture routines, and a complete wellness plan for your workday.
           </p>
           <Link href="/quiz" className="btn-primary px-10 py-3 text-base">{t("Start Assessment")}</Link>
           <div className="flex flex-wrap gap-3 justify-center mt-3">

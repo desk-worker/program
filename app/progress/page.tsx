@@ -458,7 +458,7 @@ export default function ProgressPage() {
         <Link href="/session" className="btn-outline">
           Start Session
         </Link>
-        <ShareButton text={`Day ${day} of my wellness journey! Streak: ${stats.currentStreak} 🔥 #VeronicaMethod`} />
+        <ShareButton text={`Day ${day} of my desk wellness journey! Streak: ${stats.currentStreak} 🔥 #DeskReset`} />
         <ProgressShareCard
           day={day}
           streak={stats.currentStreak}

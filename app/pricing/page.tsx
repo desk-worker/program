@@ -67,7 +67,7 @@ function PricingContent() {
       features: [
         "30-Day Program",
         "Daily guided sessions",
-        "Sleep + hot flash support",
+        "Sleep + stress support",
         "Belly tone routines",
         "Progress dashboard",
       ],
@@ -243,7 +243,7 @@ function PricingContent() {
             },
             {
               q: "What if I have specific health conditions?",
-              a: "Veronica Method is a wellness program, not medical treatment. The quiz personalizes your plan based on symptoms, but always consult your doctor before starting any new exercise or nutrition program.",
+              a: "DeskReset is a wellness program, not medical treatment. The quiz personalizes your plan based on your desk habits and pain points, but always consult your doctor before starting any new exercise program.",
             },
             {
               q: "Can I cancel anytime?",

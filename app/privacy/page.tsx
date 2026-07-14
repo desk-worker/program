@@ -13,7 +13,7 @@ export default function PrivacyPage() {
         <div className="space-y-8 text-[#5a4550] text-sm leading-relaxed">
           <div>
             <p>
-              At Veronica Method, we take your privacy seriously. This policy explains what data we collect,
+              At DeskReset, we take your privacy seriously. This policy explains what data we collect,
               how we use it, and your rights regarding your personal information.
             </p>
           </div>
@@ -98,7 +98,7 @@ export default function PrivacyPage() {
           <div>
             <h2 className="text-xl text-[#4a3f44] mb-3">8. Children</h2>
             <p>
-              Veronica Method is designed for women aged 40+. We do not knowingly collect data from
+              DeskReset is designed for desk workers of all ages. We do not knowingly collect data from
               anyone under 18 years of age.
             </p>
           </div>

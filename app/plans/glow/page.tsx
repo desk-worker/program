@@ -4,12 +4,12 @@ import Link from "next/link";
 
 export default function GlowPlanPage() {
   const features = [
-    "30-Day Menopause Transformation Program",
-    "Daily guided movement sessions",
-    "Better sleep evening routines",
-    "Hot flash calming flows",
-    "Belly tone after 40 system",
-    "Posture & confidence routines",
+    "30-Day Desk Worker Reset Program",
+    "Daily guided desk exercises",
+    "Posture correction routines",
+    "Eye strain relief flows",
+    "Back & neck pain recovery system",
+    "Wrist & hand RSI prevention",
     "Smart symptom-based daily plans",
     "Progress dashboard tracking",
     "Monthly reassessment upgrade",
@@ -17,11 +17,11 @@ export default function GlowPlanPage() {
   ];
 
   const results = [
-    "More energy in the morning",
-    "Better sleep consistency",
-    "Reduced bloating feeling",
-    "Improved waistline habits",
-    "More feminine confidence",
+    "More energy throughout the day",
+    "Less back and neck pain",
+    "Better posture habits",
+    "Reduced eye strain & headaches",
+    "More confidence in your body",
     "Daily structure & motivation",
   ];
 
@@ -30,17 +30,17 @@ export default function GlowPlanPage() {
       {/* HERO */}
       <section className="soft-card p-10 text-center mb-10">
         <p className="uppercase tracking-[0.25em] text-sm text-[#b98fa1] mb-4">
-          Glow Membership
+          Pro Membership
         </p>
 
         <h1 className="text-6xl mb-5">
-          Feel Light, Calm & Beautiful Again
+          Undo the Damage of Sitting All Day
         </h1>
 
         <p className="text-[#7b6870] text-xl max-w-3xl mx-auto leading-relaxed mb-8">
-          A complete 30-day feminine reset designed for
-          women navigating menopause symptoms, body changes
-          and low energy.
+          A complete 30-day desk wellness reset designed for
+          people who sit 8+ hours a day and want to fix their
+          posture, reduce pain and feel energized.
         </p>
 
         <div className="text-7xl mb-8">€29</div>
@@ -100,8 +100,8 @@ export default function GlowPlanPage() {
           {[
             "Lose stubborn belly weight",
             "Sleep deeper again",
-            "Reduce hot flashes",
-            "Feel feminine again",
+            "Reduce back pain",
+            "Feel confident in your body",
             "Improve posture",
             "Have a daily wellness structure",
           ].map((item) => (

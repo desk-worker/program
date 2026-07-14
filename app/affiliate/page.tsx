@@ -154,11 +154,11 @@ export default function AffiliatePage() {
               },
               {
                 platform: "Facebook Post",
-                text: `Ladies, if you're dealing with menopause symptoms — hot flashes, sleep issues, joint pain — check out Veronica Method. I've been using it and the daily routines are gentle but effective. Plus the meal plans are SO budget-friendly.\n\nFree assessment here: ${affiliateLink}`,
+                text: `If you're dealing with desk worker problems — back pain, poor posture, stiffness — check out DeskReset. I've been using it and the daily routines are gentle but effective. Plus the ergonomic guidance is SO practical.\n\nFree assessment here: ${affiliateLink}`,
               },
               {
                 platform: "WhatsApp Message",
-                text: `Hey! Have you heard of Veronica Method? It's a wellness program for women our age. Personalized exercises and meals for under €7/day. I think you'd love it: ${affiliateLink}`,
+                text: `Hey! Have you heard of DeskReset? It's a wellness program for desk workers. Personalized exercises and ergonomic guidance to fix your posture. I think you'd love it: ${affiliateLink}`,
               },
             ].map((t) => (
               <div key={t.platform} className="p-4 rounded-xl bg-white border border-[#f0e3e8]">
@@ -223,10 +223,10 @@ export default function AffiliatePage() {
           Partner Program
         </p>
         <h1 className="text-4xl mb-3 text-[#4a3f44]">
-          Become a Veronica Method Affiliate
+          Become a DeskReset Affiliate
         </h1>
         <p className="text-[#7b6870] max-w-xl mx-auto">
-          Earn 25% commission for every woman you help discover Veronica Method.
+          Earn 25% commission for every person you help discover DeskReset.
           Share your unique link, we handle everything else.
         </p>
       </section>
@@ -321,7 +321,7 @@ export default function AffiliatePage() {
             "Health bloggers",
             "Yoga instructors",
             "Nutritionists",
-            "Menopause advocates",
+            "Ergonomics consultants",
             "Wellness influencers",
             "Fitness professionals",
             "Women's health pros",

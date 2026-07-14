@@ -1,15 +1,15 @@
 {
   "id": "/",
-  "name": "Veronica Method — Menopause Wellness",
-  "short_name": "Veronica",
-  "description": "Personalized exercises, budget meal plans & supplement guide for women 40+. Evidence-based program for hot flashes, sleep, joint pain, pelvic health and more.",
+  "name": "DeskReset — Office Wellness for Desk Workers",
+  "short_name": "DeskReset",
+  "description": "Personalized desk exercises, posture correction, eye strain relief and ergonomic guidance for people who sit 8+ hours a day. Evidence-based program for back pain, neck stiffness, wrist health and more.",
   "start_url": "/dashboard",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#e5d5da",
-  "theme_color": "#a8687a",
+  "background_color": "#f0f4f8",
+  "theme_color": "#2563eb",
   "orientation": "portrait",
-  "categories": ["health", "fitness", "lifestyle"],
+  "categories": ["health", "fitness", "productivity"],
   "lang": "en",
   "dir": "ltr",
   "prefer_related_applications": false,
@@ -59,14 +59,14 @@
       "sizes": "512x512",
       "type": "image/png",
       "form_factor": "narrow",
-      "label": "Veronica Method Dashboard"
+      "label": "DeskReset Dashboard"
     },
     {
       "src": "./icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "form_factor": "wide",
-      "label": "Veronica Method Program"
+      "label": "DeskReset Program"
     }
   ],
   "serviceworker": {

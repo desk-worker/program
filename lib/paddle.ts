@@ -10,12 +10,12 @@ const PADDLE_API_BASE = process.env.NEXT_PUBLIC_PADDLE_ENV === "production"
 export const PADDLE_PLANS = {
   glow: {
     priceId: process.env.NEXT_PUBLIC_PADDLE_GLOW_PRICE_ID || "",
-    name: "Veronica Glow",
+    name: "DeskReset Pro",
     price: 29,
   },
   elite: {
     priceId: process.env.NEXT_PUBLIC_PADDLE_ELITE_PRICE_ID || "",
-    name: "Veronica Elite",
+    name: "DeskReset Elite",
     price: 79,
   },
 } as const;

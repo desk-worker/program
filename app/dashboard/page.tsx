@@ -199,7 +199,7 @@ function WaterTracker({ target }: { target: number }) {
       </div>
 
       <p className="text-[9px] text-[#b98fa1] mt-3 italic">
-        💡 Proper hydration reduces hot flashes, supports joint lubrication, and improves skin elasticity.
+        💡 Proper hydration reduces muscle stiffness, supports joint lubrication, and improves focus.
       </p>
     </section>
   );
@@ -228,9 +228,9 @@ function SmartInsights({ day, plan, symptoms }: { day: number; plan: string; sym
     } catch {}
 
     // Symptom based
-    if (symptoms.includes("Hot flashes")) insights.push("🌡️ For hot flashes: sage tea + cooling breath technique. Most women see improvement by week 2.");
-    if (symptoms.includes("Pelvic prolapse")) insights.push("🩺 Pelvic support tip: do your Kegels before getting out of bed, and try legs-up-the-wall for 3 min daily.");
-    if (symptoms.includes("Weight gain")) insights.push("⚖️ Metabolism tip: strength exercises before breakfast can boost fat burning for 24 hours.");
+    if (symptoms.includes("Back pain")) insights.push("🔙 For back pain: cat-cow stretches + hip flexor release. Most people see improvement by week 2.");
+    if (symptoms.includes("Eye strain")) insights.push("👁️ For eye strain: 20-20-20 rule + palming exercise. Take a screen break every 20 minutes.");
+    if (symptoms.includes("Neck stiffness")) insights.push("🦒 Neck tip: chin tucks + gentle neck rolls before and after work. Keep monitor at eye level.");
 
     // Day-based milestones
     if (day === 7) insights.push("🎉 One week complete! Your body is already adapting. Foundation phase is building your base.");
@@ -500,7 +500,7 @@ export default function DashboardPage() {
       "You deserve to feel good in your own skin.",
       "Consistency beats perfection. Always.",
       "Your future self is thanking you right now.",
-      "Menopause is not an ending. It's a powerful new chapter.",
+      "Sitting all day is the new smoking. You're breaking the cycle.",
       "You are more resilient than you know.",
       "Small daily improvements lead to stunning results.",
       "Listen to your body. It knows what it needs.",

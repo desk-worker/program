@@ -13,15 +13,15 @@ export default function TermsPage() {
         <div className="space-y-8 text-[#5a4550] text-sm leading-relaxed">
           <div>
             <p>
-              By using Veronica Method, you agree to these terms. Please read them carefully.
+              By using DeskReset, you agree to these terms. Please read them carefully.
             </p>
           </div>
 
           <div>
             <h2 className="text-xl text-[#4a3f44] mb-3">1. Service Description</h2>
             <p>
-              Veronica Method is a digital wellness platform providing personalized exercise programs,
-              meal plans, supplement guidance, and progress tracking for women experiencing menopause.
+              DeskReset is a digital wellness platform providing personalized exercise programs,
+              posture correction routines, ergonomic guidance, and progress tracking for people who work at a desk.
               The service is delivered via web application and mobile app.
             </p>
           </div>
@@ -29,15 +29,15 @@ export default function TermsPage() {
           <div>
             <h2 className="text-xl text-[#4a3f44] mb-3">2. Medical Disclaimer</h2>
             <p className="mb-3">
-              <strong>Veronica Method is not a medical service.</strong> Our content is for informational
+              <strong>DeskReset is not a medical service.</strong> Our content is for informational
               and educational purposes only. It does not constitute medical advice, diagnosis, or treatment.
             </p>
             <ul className="space-y-2 ml-4">
               <li>Always consult your doctor before starting any exercise program.</li>
               <li>Always consult your doctor before taking supplements, especially if you take medication.</li>
               <li>Stop exercising immediately if you experience pain, dizziness, or discomfort.</li>
-              <li>Our pelvic floor exercises are informational — see a pelvic physiotherapist for clinical assessment.</li>
-              <li>Meal plans are general guidance — consult a dietitian for specific medical dietary needs.</li>
+              <li>Our exercises are informational — see a physiotherapist for clinical assessment of chronic pain.</li>
+              <li>Supplement recommendations are general guidance — consult a healthcare professional for specific needs.</li>
             </ul>
           </div>
 
@@ -54,8 +54,8 @@ export default function TermsPage() {
           <div>
             <h2 className="text-xl text-[#4a3f44] mb-3">4. Free & Premium Plans</h2>
             <ul className="space-y-2 ml-4">
-              <li><strong>Free plan:</strong> 7 days of exercises, Day 1 meal plan, supplement guide preview, progress tracking.</li>
-              <li><strong>Glow plan (€29):</strong> 30 days of full access to all features.</li>
+              <li><strong>Free plan:</strong> 7 days of exercises, ergonomic assessment, supplement guide preview, progress tracking.</li>
+              <li><strong>Pro plan (€29):</strong> 30 days of full access to all features.</li>
               <li><strong>Elite plan (€79):</strong> 90 days of full access with advanced features.</li>
               <li>All premium plans are one-time payments, not subscriptions.</li>
               <li>Access expires after the plan duration (30 or 90 days from purchase).</li>
@@ -85,7 +85,7 @@ export default function TermsPage() {
           <div>
             <h2 className="text-xl text-[#4a3f44] mb-3">7. Intellectual Property</h2>
             <p>
-              All content (exercises, meal plans, recipes, text, images, code) is owned by Veronica Method.
+              All content (exercises, routines, guides, text, images, code) is owned by DeskReset.
               You may not copy, redistribute, or resell any content without written permission.
               Personal use within the app is permitted.
             </p>
@@ -104,8 +104,8 @@ export default function TermsPage() {
           <div>
             <h2 className="text-xl text-[#4a3f44] mb-3">9. Limitation of Liability</h2>
             <p>
-              Veronica Method is provided &ldquo;as is&rdquo; without warranties. We are not liable for any
-              injuries, health issues, or damages arising from use of our exercises, meal plans, or
+              DeskReset is provided &ldquo;as is&rdquo; without warranties. We are not liable for any
+              injuries, health issues, or damages arising from use of our exercises, routines, or
               supplement recommendations. Use at your own risk and always consult healthcare professionals.
             </p>
           </div>

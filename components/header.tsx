@@ -75,15 +75,15 @@ export default function Header() {
           <Link href="/" className="flex items-center gap-2 shrink-0">
             <img
               src="/logo.png"
-              alt="Veronica Method"
+              alt="DeskReset"
               className="w-14 h-14 rounded-xl shadow-md object-contain"
             />
             <div className="hidden sm:block">
               <div className="text-xl font-semibold leading-none tracking-tight text-[#7f5665]">
-                Veronica Method
+                DeskReset
               </div>
               <div className="text-[8px] uppercase tracking-[0.25em] text-[#b38d98] mt-0.5">
-                The Complete Menopause Program
+                Wellness for Desk Workers
               </div>
             </div>
           </Link>
@@ -108,7 +108,7 @@ export default function Header() {
 
             {/* Instagram */}
             <a
-              href="https://instagram.com/veronica_menopause_program"
+              href="https://instagram.com/desk_reset"
               target="_blank"
               rel="noopener noreferrer"
               className="p-2 rounded-xl hover:bg-[#fdf2f5] transition-colors"

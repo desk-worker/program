@@ -7,42 +7,42 @@ import ClientShell from "@/components/ClientShell";
 import PaddleProvider from "@/components/PaddleProvider";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_APP_URL || "https://menopause-program.vercel.app"),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_APP_URL || "https://desk-reset.vercel.app"),
   title: {
-    default: "Veronica Method | The Complete Menopause Program",
-    template: "%s | Veronica Method",
+    default: "DeskReset | Wellness Program for Desk Workers",
+    template: "%s | DeskReset",
   },
   description:
-    "The complete menopause program: personalized exercises, budget meal plans under €7/day, supplement guide and daily support for women after 40.",
+    "The complete wellness program for desk workers: posture exercises, stretch routines, ergonomic guidance and daily support for people who sit 8+ hours a day.",
   manifest: "/manifest.json",
   alternates: {
     canonical: "/",
   },
   keywords: [
-    "menopause program",
-    "menopause exercises",
-    "menopause meal plan",
-    "menopause supplements",
-    "women over 40 fitness",
-    "hormone balance exercises",
-    "hot flash relief",
-    "sleep improvement menopause",
-    "budget healthy eating menopause",
-    "pelvic floor exercises",
+    "desk exercises",
+    "office stretches",
+    "posture correction",
+    "back pain desk worker",
+    "neck pain computer",
+    "wrist exercises RSI",
+    "ergonomic workspace",
+    "sitting too long",
+    "desk worker wellness",
+    "eye strain relief",
   ],
   openGraph: {
-    title: "Veronica Method | The Complete Menopause Program",
+    title: "DeskReset | Wellness Program for Desk Workers",
     description:
-      "Personalized exercises, budget meal plans and supplement guidance for women navigating menopause.",
+      "Personalized desk exercises, posture correction and ergonomic guidance for people who sit all day.",
     type: "website",
     locale: "en_US",
-    siteName: "Veronica Method",
+    siteName: "DeskReset",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Veronica Method | The Complete Menopause Program",
+    title: "DeskReset | Wellness Program for Desk Workers",
     description:
-      "Personalized exercises, budget meals under €7/day, supplement guide. The complete menopause program for women after 40.",
+      "Personalized desk exercises, posture routines, eye strain relief. The complete wellness program for desk workers.",
   },
   robots: {
     index: true,
@@ -61,7 +61,7 @@ export default function RootLayout({
         <link rel="icon" href="/favicon.ico" sizes="any" />
         <link rel="icon" href="/icon.svg" type="image/svg+xml" />
         <link rel="apple-touch-icon" href="/icon-192.png" />
-        <link rel="alternate" type="application/rss+xml" title="Veronica Method Blog" href="/feed.xml" />
+        <link rel="alternate" type="application/rss+xml" title="DeskReset Blog" href="/feed.xml" />
         <link rel="dns-prefetch" href="https://yxzttbqkamyrfabdhgau.supabase.co" />
         <link rel="preconnect" href="https://yxzttbqkamyrfabdhgau.supabase.co" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -69,11 +69,11 @@ export default function RootLayout({
         <link rel="preconnect" href="https://cdn.paddle.com" />
         <link rel="dns-prefetch" href="https://buy.paddle.com" />
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
-        <meta name="theme-color" content="#a8687a" />
+        <meta name="theme-color" content="#2563eb" />
         <meta name="apple-mobile-web-app-capable" content="yes" />
         <meta name="mobile-web-app-capable" content="yes" />
         <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-        <meta name="apple-mobile-web-app-title" content="Veronica Method" />
+        <meta name="apple-mobile-web-app-title" content="DeskReset" />
         {/* Dark mode — sprečava flash of light mode */}
         <script dangerouslySetInnerHTML={{ __html: `try{if(localStorage.getItem("darkMode")==="true")document.documentElement.classList.add("dark")}catch(e){}` }} />
         {process.env.NEXT_PUBLIC_PLAUSIBLE_DOMAIN && (
@@ -89,26 +89,26 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "WebApplication",
-              name: "Veronica Method",
+              name: "DeskReset",
               description:
-                "The complete menopause program: personalized exercises, budget meal plans and supplement guidance for women after 40.",
-              url: "https://menopause-program.vercel.app",
+                "The complete wellness program for desk workers: posture exercises, stretch routines, ergonomic guidance and daily support for people who sit 8+ hours a day.",
+              url: "https://desk-reset.vercel.app",
               applicationCategory: "HealthApplication",
               operatingSystem: "Web, Android, iOS",
               offers: [
                 {
                   "@type": "Offer",
-                  name: "Glow Plan",
+                  name: "Pro Plan",
                   price: "29",
                   priceCurrency: "EUR",
-                  description: "30-day menopause wellness program",
+                  description: "30-day desk wellness program",
                 },
                 {
                   "@type": "Offer",
                   name: "Elite Plan",
                   price: "79",
                   priceCurrency: "EUR",
-                  description: "90-day premium transformation program",
+                  description: "90-day premium desk wellness program",
                 },
               ],
             }),
@@ -120,14 +120,14 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Organization",
-              name: "Veronica Method",
-              url: "https://menopause-program.vercel.app",
-              logo: "https://menopause-program.vercel.app/icon-512.png",
-              sameAs: ["https://instagram.com/veronica_menopause_program"],
+              name: "DeskReset",
+              url: "https://desk-reset.vercel.app",
+              logo: "https://desk-reset.vercel.app/icon-512.png",
+              sameAs: [],
               contactPoint: {
                 "@type": "ContactPoint",
                 contactType: "customer service",
-                url: "https://menopause-program.vercel.app/contact",
+                url: "https://desk-reset.vercel.app/contact",
               },
             }),
           }}
@@ -145,24 +145,24 @@ export default function RootLayout({
             className="fixed inset-0 -z-20"
             style={{
               background:
-                "linear-gradient(180deg, #e5d5da 0%, #dfd0d5 50%, #dac8ce 100%)",
+                "linear-gradient(180deg, #f0f4f8 0%, #e8eef4 50%, #e2e8f0 100%)",
             }}
           />
           <div
             className="fixed inset-0 -z-10 opacity-50"
             style={{
               background:
-                "radial-gradient(circle at 90% 5%, rgba(168,104,122,.12), transparent 15%), radial-gradient(circle at 5% 85%, rgba(140,90,110,.10), transparent 18%)",
+                "radial-gradient(circle at 90% 5%, rgba(37,99,235,.06), transparent 15%), radial-gradient(circle at 5% 85%, rgba(30,64,175,.05), transparent 18%)",
             }}
           />
-          <div className="fixed top-10 -left-16 w-48 h-48 rounded-full bg-[#c8a0ad] blur-3xl opacity-15 -z-10" />
-          <div className="fixed bottom-10 -right-16 w-56 h-56 rounded-full bg-[#b89098] blur-3xl opacity-15 -z-10" />
+          <div className="fixed top-10 -left-16 w-48 h-48 rounded-full bg-[#93c5fd] blur-3xl opacity-10 -z-10" />
+          <div className="fixed bottom-10 -right-16 w-56 h-56 rounded-full bg-[#60a5fa] blur-3xl opacity-10 -z-10" />
 
           <Header />
 
           <noscript>
-            <div style={{ padding: "2rem", textAlign: "center", background: "#fdf2f5", borderBottom: "1px solid #f0e3e8" }}>
-              <p style={{ color: "#4a3f44" }}>JavaScript is required to use Veronica Method. Please enable JavaScript in your browser settings.</p>
+            <div style={{ padding: "2rem", textAlign: "center", background: "#f0f4f8", borderBottom: "1px solid #e2e8f0" }}>
+              <p style={{ color: "#1e293b" }}>JavaScript is required to use DeskReset. Please enable JavaScript in your browser settings.</p>
             </div>
           </noscript>
 

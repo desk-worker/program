@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = process.env.NEXT_PUBLIC_APP_URL || "https://veronica-method.vercel.app";
+  const base = process.env.NEXT_PUBLIC_APP_URL || "https://desk-reset.vercel.app";
 
   return [
     // Core pages

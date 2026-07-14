@@ -17,7 +17,7 @@ export default function BlogJsonLd({
   dateModified?: string;
   image?: string;
 }) {
-  const url = `https://veronica-method.vercel.app/blog/${slug}`;
+  const url = `https://desk-reset.vercel.app/blog/${slug}`;
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -29,22 +29,22 @@ export default function BlogJsonLd({
     dateModified: dateModified || datePublished,
     author: {
       "@type": "Organization",
-      name: "Veronica Method",
-      url: "https://veronica-method.vercel.app",
+      name: "DeskReset",
+      url: "https://desk-reset.vercel.app",
     },
     publisher: {
       "@type": "Organization",
-      name: "Veronica Method",
+      name: "DeskReset",
       logo: {
         "@type": "ImageObject",
-        url: "https://veronica-method.vercel.app/icon-512.png",
+        url: "https://desk-reset.vercel.app/icon-512.png",
       },
     },
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
     ...(image && {
       image: {
         "@type": "ImageObject",
-        url: image.startsWith("http") ? image : `https://veronica-method.vercel.app${image}`,
+        url: image.startsWith("http") ? image : `https://desk-reset.vercel.app${image}`,
       },
     }),
   };

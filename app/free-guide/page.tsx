@@ -34,7 +34,7 @@ export default function FreeGuidePage() {
           <div className="text-5xl mb-4">📖</div>
           <h1 className="text-3xl text-[#4a3f44] mb-3">Your Guide is Ready!</h1>
           <p className="text-sm text-[#5a4550] mb-6">
-            Click below to open your free menopause wellness guide. You can save it as PDF or print it.
+            Click below to open your free desk wellness guide. You can save it as PDF or print it.
           </p>
           <Link
             href="/guide"
@@ -63,14 +63,14 @@ export default function FreeGuidePage() {
         {/* LEFT — what's inside */}
         <section className="soft-card p-6">
           <p className="uppercase tracking-[0.2em] text-[10px] text-[#a8687a] font-bold mb-3">Free Download</p>
-          <h1 className="text-3xl text-[#4a3f44] mb-4">The Complete Menopause Wellness Guide</h1>
+          <h1 className="text-3xl text-[#4a3f44] mb-4">The Complete Desk Worker Wellness Guide</h1>
           <p className="text-sm text-[#5a4550] mb-6">
             A 30-page evidence-based guide covering exercises, nutrition, supplements and daily routines for women 40+.
           </p>
 
           <div className="space-y-3 mb-6">
             {[
-              "10 best exercises for hot flashes & sleep",
+              "10 best desk exercises for back pain & posture",
               "7-day meal plan under €7/day with recipes",
               "Complete supplement guide with doses & timing",
               "Pelvic floor rehabilitation protocol",
@@ -128,7 +128,7 @@ export default function FreeGuidePage() {
             <p className="text-[10px] text-[#7d5565] text-center mb-3">Share with a friend who needs this:</p>
             <div className="flex gap-2 justify-center flex-wrap">
               <a
-                href="https://wa.me/?text=Free%20menopause%20wellness%20guide%20%E2%80%94%20exercises%2C%20meal%20plans%20%26%20supplements%20for%20women%2040%2B%20%F0%9F%8C%B8%20https%3A%2F%2Fveronica-method.vercel.app%2Ffree-guide"
+                href="https://wa.me/?text=Free%20desk%20wellness%20guide%20%E2%80%94%20exercises%2C%20posture%20fixes%20%26%20ergonomic%20tips%20for%20desk%20workers%20%F0%9F%AA%91%20https%3A%2F%2Fdesk-reset.vercel.app%2Ffree-guide"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-3 py-2 rounded-xl bg-green-50 border border-green-200 text-xs text-green-700 hover:bg-green-100 transition-colors"
@@ -136,7 +136,7 @@ export default function FreeGuidePage() {
                 💬 WhatsApp
               </a>
               <a
-                href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fveronica-method.vercel.app%2Ffree-guide"
+                href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdesk-reset.vercel.app%2Ffree-guide"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-3 py-2 rounded-xl bg-blue-50 border border-blue-200 text-xs text-blue-700 hover:bg-blue-100 transition-colors"
@@ -144,7 +144,7 @@ export default function FreeGuidePage() {
                 📘 Facebook
               </a>
               <a
-                href="mailto:?subject=Free%20Menopause%20Wellness%20Guide&body=I%20found%20this%20free%20guide%20for%20menopause%20wellness%20%E2%80%94%20exercises%2C%20meal%20plans%20and%20supplements.%20Check%20it%20out%3A%20https%3A%2F%2Fveronica-method.vercel.app%2Ffree-guide"
+                href="mailto:?subject=Free%20Desk%20Wellness%20Guide&body=I%20found%20this%20free%20guide%20for%20desk%20workers%20%E2%80%94%20exercises%2C%20posture%20fixes%20and%20ergonomic%20tips.%20Check%20it%20out%3A%20https%3A%2F%2Fdesk-reset.vercel.app%2Ffree-guide"
                 className="px-3 py-2 rounded-xl bg-gray-50 border border-gray-200 text-xs text-gray-700 hover:bg-gray-100 transition-colors"
               >
                 ✉️ Email

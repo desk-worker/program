@@ -4,69 +4,69 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Wellness Blog",
   description:
-    "Expert tips on menopause wellness, budget-friendly nutrition, exercise routines and hormone balance for women over 40.",
+    "Expert tips on desk worker wellness, posture correction, ergonomics and exercise routines for people who sit all day.",
 };
 
 const articles = [
   {
     slug: "dry-brushing-benefits",
-    title: "Dry Brushing: The 5-Minute Ritual That Transforms Your Skin & Circulation",
+    title: "Dry Brushing: The 5-Minute Ritual That Transforms Your Circulation",
     excerpt:
-      "How this ancient technique boosts lymphatic drainage, reduces cellulite, energizes your body and supports immunity — all in 5 minutes before your morning shower.",
+      "How this ancient technique boosts lymphatic drainage, energizes your body after a long day of sitting and supports recovery.",
     category: "Wellness",
     readTime: "6 min",
     date: "2026-06-29",
   },
   {
     slug: "exercises-for-hot-flashes",
-    title: "5 Gentle Exercises That Help Reduce Hot Flashes",
+    title: "5 Desk Exercises That Instantly Relieve Back Tension",
     excerpt:
-      "Breathing techniques and cooling movements that calm your nervous system and reduce hot flash frequency within 2 weeks.",
+      "Quick movements you can do without leaving your chair that decompress your spine and release hours of sitting stress.",
     category: "Exercise",
     readTime: "4 min",
     date: "2026-04-15",
   },
   {
     slug: "menopause-meal-plan-budget",
-    title: "Hormone-Friendly Meals Under €6 Per Day",
+    title: "Brain-Fuel Meals Under €6 Per Day for Desk Workers",
     excerpt:
-      "A complete day of eating that supports estrogen balance, reduces bloating and costs less than a coffee shop lunch.",
+      "A complete day of eating that supports focus, reduces inflammation and costs less than a coffee shop lunch.",
     category: "Nutrition",
     readTime: "5 min",
     date: "2026-04-10",
   },
   {
     slug: "sleep-better-after-40",
-    title: "The Evening Routine That Fixed My Menopause Insomnia",
+    title: "The Evening Routine That Fixed My Screen-Wrecked Sleep",
     excerpt:
-      "A simple 15-minute wind-down sequence combining breathing, gentle stretches and one surprising habit change.",
+      "A simple 15-minute wind-down sequence that counters blue light exposure and helps you fall asleep faster.",
     category: "Sleep",
     readTime: "3 min",
     date: "2026-04-05",
   },
   {
     slug: "pelvic-floor-beginners",
-    title: "Pelvic Floor Exercises: A Beginner's Guide for Women 40+",
+    title: "Wrist & Hand Exercises: RSI Prevention for Desk Workers",
     excerpt:
-      "Why your pelvic floor weakens during menopause and 3 simple exercises you can do anywhere to strengthen it.",
+      "Why your wrists hurt from typing and 3 simple exercises you can do anywhere to prevent carpal tunnel.",
     category: "Exercise",
     readTime: "4 min",
     date: "2026-03-28",
   },
   {
     slug: "joint-pain-menopause",
-    title: "Why Your Joints Hurt More After 40 (And What Actually Helps)",
+    title: "Why Your Back Hurts After Sitting All Day (And What Helps)",
     excerpt:
-      "The hormone-joint connection explained, plus 4 anti-inflammatory foods and mobility exercises that bring relief.",
+      "The sitting-posture-pain connection explained, plus 4 anti-inflammatory foods and mobility exercises that bring relief.",
     category: "Health",
     readTime: "5 min",
     date: "2026-03-20",
   },
   {
     slug: "confidence-posture-midlife",
-    title: "How Better Posture Changed My Confidence at 52",
+    title: "How Better Posture Changed My Confidence (And Energy)",
     excerpt:
-      "The link between posture, mood and self-image — plus a 5-minute daily routine that makes a visible difference.",
+      "The link between posture, mood and productivity — plus a 5-minute daily routine that makes a visible difference.",
     category: "Mindset",
     readTime: "3 min",
     date: "2026-03-15",
@@ -80,10 +80,10 @@ export default function BlogPage() {
         <p className="uppercase tracking-[0.25em] text-xs text-[#b98fa1] mb-4 font-bold">
           Wellness Journal
         </p>
-        <h1 className="text-5xl mb-4 text-[#4a3f44]">The Veronica Method Blog</h1>
+        <h1 className="text-5xl mb-4 text-[#4a3f44]">The DeskReset Blog</h1>
         <p className="text-[#7b6870] text-lg max-w-2xl">
-          Expert guidance on menopause wellness, nutrition on a budget, gentle
-          exercise and building confidence through midlife.
+          Expert guidance on desk worker wellness, posture correction, ergonomics,
+          and staying healthy when you sit for a living.
         </p>
       </section>
 
@@ -120,7 +120,7 @@ export default function BlogPage() {
 
       <section className="soft-card p-10 text-center">
         <h2 className="text-3xl text-[#4a3f44] mb-4">
-          Ready to Start Your Journey?
+          Ready to Reset Your Desk Habits?
         </h2>
         <p className="text-[#7b6870] mb-6">
           Take our free 2-minute assessment and get a personalized plan.

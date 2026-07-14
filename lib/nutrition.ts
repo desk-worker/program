@@ -1,5 +1,5 @@
 // ============================================================
-// Veronica Method PERSONALIZED NUTRITION ENGINE
+// DeskReset PERSONALIZED NUTRITION ENGINE
 // Budget-optimized meal plans based on quiz data, symptoms,
 // goals, and calorie needs. Different meals every day.
 // All meals under €7/day total.
@@ -46,7 +46,7 @@ export type MealTag =
   | "low-cal"
   | "quick"
   | "collagen-support"
-  | "pelvic-health"
+  | "focus-support"
   | "iron-rich";
 
 export type MealSlot = "breakfast" | "lunch" | "dinner" | "snack";
@@ -113,24 +113,27 @@ export function calculateNutrition(data: UserData): NutritionResult {
 // ============================================================
 
 const SYMPTOM_TAGS: Record<string, MealTag[]> = {
-  "Hot flashes":    ["cooling", "hormone-balance", "anti-inflammatory"],
-  "Poor sleep":     ["sleep-support", "mood-lift", "anti-inflammatory"],
-  "Weight gain":    ["metabolism", "high-protein", "low-cal"],
-  "Low energy":     ["energy-boost", "high-protein", "iron-rich"],
-  "Joint pain":     ["anti-inflammatory", "joint-support", "bone-strength", "collagen-support"],
-  "Bloating":       ["gut-health", "anti-inflammatory", "low-cal"],
-  "Back pain":      ["anti-inflammatory", "bone-strength", "joint-support"],
-  "Mood swings":    ["mood-lift", "hormone-balance", "gut-health"],
-  "Low confidence": ["energy-boost", "high-protein", "mood-lift"],
-  "Incontinence":   ["pelvic-health", "collagen-support", "anti-inflammatory", "gut-health"],
-  "Pelvic prolapse": ["pelvic-health", "collagen-support", "bone-strength", "high-protein"],
+  "Back pain":         ["anti-inflammatory", "joint-support", "bone-strength"],
+  "Neck stiffness":   ["anti-inflammatory", "joint-support", "collagen-support"],
+  "Shoulder tension":  ["anti-inflammatory", "joint-support", "energy-boost"],
+  "Wrist pain":       ["anti-inflammatory", "collagen-support", "joint-support"],
+  "Eye strain":       ["anti-inflammatory", "energy-boost", "mood-lift"],
+  "Headaches":        ["anti-inflammatory", "sleep-support", "energy-boost"],
+  "Low energy":       ["energy-boost", "high-protein", "iron-rich"],
+  "Poor posture":     ["bone-strength", "high-protein", "collagen-support"],
+  "Tight hips":       ["anti-inflammatory", "joint-support", "collagen-support"],
+  "Stress":           ["mood-lift", "sleep-support", "gut-health"],
+  "Poor sleep":       ["sleep-support", "mood-lift", "anti-inflammatory"],
 };
 
 const GOAL_TAGS: Record<string, MealTag[]> = {
-  fat_loss:  ["low-cal", "high-protein", "metabolism"],
-  tone:      ["high-protein", "metabolism", "energy-boost"],
-  energy:    ["energy-boost", "high-protein", "anti-inflammatory"],
-  maintain:  ["hormone-balance", "gut-health", "anti-inflammatory"],
+  posture:      ["bone-strength", "high-protein", "collagen-support"],
+  pain_relief:  ["anti-inflammatory", "joint-support", "collagen-support"],
+  energy:       ["energy-boost", "high-protein", "anti-inflammatory"],
+  prevent:      ["anti-inflammatory", "bone-strength", "gut-health"],
+  fat_loss:     ["low-cal", "high-protein", "metabolism"],
+  tone:         ["high-protein", "metabolism", "energy-boost"],
+  maintain:     ["gut-health", "anti-inflammatory", "energy-boost"],
 };
 
 // ============================================================
@@ -140,8 +143,8 @@ const GOAL_TAGS: Record<string, MealTag[]> = {
 
 const BREAKFASTS: Meal[] = [
   {
-    title: "Overnight Hormone Oats",
-    subtitle: "Anti-bloat flaxseed breakfast",
+    title: "Overnight Power Oats",
+    subtitle: "Anti-inflammatory flaxseed breakfast",
     ingredients: ["Rolled oats", "Flaxseeds", "Apple", "Cinnamon", "Water or milk"],
     amounts: ["50g", "1 tbsp", "1 medium", "1 tsp", "200ml"],
     steps: [
@@ -151,7 +154,7 @@ const BREAKFASTS: Meal[] = [
       "In the morning, dice apple and mix in.",
       "Eat cold or microwave 2 min if you prefer warm."
     ],
-    benefits: ["High fiber for digestion", "Flax supports estrogen balance", "Cinnamon stabilizes blood sugar"],
+    benefits: ["High fiber for digestion", "Flax supports brain function", "Cinnamon stabilizes blood sugar"],
     kcal: 330, protein: 12, prep: "5 min + overnight", price: 0.75,
     tags: ["hormone-balance", "gut-health", "low-cal"],
   },
@@ -221,7 +224,7 @@ const BREAKFASTS: Meal[] = [
   },
   {
     title: "Avocado Toast with Seeds",
-    subtitle: "Healthy fats hormone breakfast",
+    subtitle: "Healthy fats brain-fuel breakfast",
     ingredients: ["Whole grain bread", "Avocado", "Lemon juice", "Pumpkin seeds", "Chili flakes"],
     amounts: ["2 slices", "½ medium", "1 tsp", "1 tbsp", "Pinch"],
     steps: [
@@ -231,7 +234,7 @@ const BREAKFASTS: Meal[] = [
       "Top with pumpkin seeds and chili flakes.",
       "Eat immediately for best texture."
     ],
-    benefits: ["Healthy fats support hormone production", "Zinc from pumpkin seeds", "Fiber for digestion"],
+    benefits: ["Healthy fats support brain function", "Zinc from pumpkin seeds", "Fiber for digestion"],
     kcal: 370, protein: 12, prep: "5 min", price: 1.20,
     tags: ["hormone-balance", "energy-boost", "quick"],
   },
@@ -263,13 +266,13 @@ const BREAKFASTS: Meal[] = [
       "Garnish with fresh mint.",
       "Eat as-is — refreshing and filling."
     ],
-    benefits: ["Casein protein for long satiety", "Cooling for hot flashes", "Flax for estrogen support"],
+    benefits: ["Casein protein for long satiety", "Refreshing and light", "Omega-3 from flaxseeds"],
     kcal: 280, protein: 28, prep: "3 min", price: 1.00,
     tags: ["cooling", "high-protein", "quick", "hormone-balance"],
   },
   {
     title: "Collagen Berry Smoothie Bowl",
-    subtitle: "Tissue-repair breakfast for pelvic health",
+    subtitle: "Tissue-repair breakfast for joint health",
     ingredients: ["Greek yogurt", "Frozen berries", "Banana", "Chia seeds", "Pumpkin seeds", "Honey"],
     amounts: ["150g", "100g", "½ medium", "1 tbsp", "1 tbsp", "1 tsp"],
     steps: [
@@ -278,9 +281,9 @@ const BREAKFASTS: Meal[] = [
       "Top with chia seeds and pumpkin seeds.",
       "Drizzle honey. Eat with a spoon."
     ],
-    benefits: ["Vitamin C from berries supports collagen synthesis", "Zinc from pumpkin seeds aids tissue repair", "Protein for pelvic floor muscle recovery"],
+    benefits: ["Vitamin C from berries supports collagen synthesis", "Zinc from pumpkin seeds aids tissue repair", "Protein for muscle recovery"],
     kcal: 380, protein: 22, prep: "5 min", price: 1.40,
-    tags: ["high-protein", "anti-inflammatory", "gut-health", "collagen-support", "pelvic-health"],
+    tags: ["high-protein", "anti-inflammatory", "gut-health", "collagen-support", "focus-support"],
   },
   {
     title: "Spinach & Red Pepper Egg Muffins",
@@ -324,9 +327,9 @@ const BREAKFASTS: Meal[] = [
       "Spread avocado on toast, top with sardines.",
       "Squeeze remaining lemon over. Season with pepper."
     ],
-    benefits: ["Sardine bones provide calcium for pelvic support", "Omega-3 reduces inflammation", "Vitamin D for bone density"],
+    benefits: ["Sardine bones provide calcium for bone support", "Omega-3 reduces inflammation", "Vitamin D for bone density"],
     kcal: 410, protein: 28, prep: "5 min", price: 1.20,
-    tags: ["bone-strength", "anti-inflammatory", "high-protein", "pelvic-health", "collagen-support"],
+    tags: ["bone-strength", "anti-inflammatory", "high-protein", "focus-support", "collagen-support"],
   },
 ];
 
@@ -381,7 +384,7 @@ const LUNCHES: Meal[] = [
   },
   {
     title: "Sardine & Sweet Potato Plate",
-    subtitle: "Omega-3 powerhouse for hormones",
+    subtitle: "Omega-3 powerhouse for brain & joints",
     ingredients: ["Canned sardines", "Sweet potato", "Green beans", "Lemon"],
     amounts: ["1 can (120g)", "1 medium", "Handful", "½ lemon"],
     steps: [
@@ -473,7 +476,7 @@ const LUNCHES: Meal[] = [
     ],
     benefits: ["Vitamin C from orange + kale boosts collagen production", "Zinc from pumpkin seeds for tissue repair", "Lean protein for muscle maintenance"],
     kcal: 480, protein: 42, prep: "15 min", price: 2.10,
-    tags: ["high-protein", "anti-inflammatory", "energy-boost", "collagen-support", "pelvic-health"],
+    tags: ["high-protein", "anti-inflammatory", "energy-boost", "collagen-support", "focus-support"],
   },
   {
     title: "Bone Broth Lentil Soup",
@@ -528,7 +531,7 @@ const DINNERS: Meal[] = [
   },
   {
     title: "Baked Salmon with Broccoli",
-    subtitle: "Omega-3 hormone support dinner",
+    subtitle: "Omega-3 anti-inflammatory dinner",
     ingredients: ["Salmon fillet", "Broccoli", "Lemon", "Olive oil", "Garlic powder"],
     amounts: ["130g", "1 cup florets", "½ lemon", "1 tsp", "½ tsp"],
     steps: [
@@ -538,7 +541,7 @@ const DINNERS: Meal[] = [
       "Add broccoli florets around salmon.",
       "Bake 15 min. Broccoli should be tender-crisp."
     ],
-    benefits: ["Best source of omega-3 for hormones", "Broccoli supports estrogen metabolism", "Anti-inflammatory meal"],
+    benefits: ["Best source of omega-3 for brain health", "Broccoli supports detoxification", "Anti-inflammatory meal"],
     kcal: 440, protein: 38, prep: "20 min", price: 2.40,
     tags: ["hormone-balance", "anti-inflammatory", "high-protein", "bone-strength"],
   },
@@ -576,7 +579,7 @@ const DINNERS: Meal[] = [
   },
   {
     title: "Stuffed Sweet Potato",
-    subtitle: "Hormone-balancing comfort dinner",
+    subtitle: "Comforting nutrient-dense dinner",
     ingredients: ["Sweet potato", "Black beans (canned)", "Greek yogurt", "Cumin", "Lime"],
     amounts: ["1 large", "½ can", "2 tbsp", "½ tsp", "½ lime"],
     steps: [
@@ -608,7 +611,7 @@ const DINNERS: Meal[] = [
   },
   {
     title: "Cooling Cucumber Noodle Bowl",
-    subtitle: "Light summer dinner for hot flashes",
+    subtitle: "Light refreshing summer dinner",
     ingredients: ["Rice noodles", "Cucumber", "Edamame", "Sesame oil", "Soy sauce"],
     amounts: ["60g", "1 medium", "80g", "1 tsp", "1 tbsp"],
     steps: [
@@ -618,7 +621,7 @@ const DINNERS: Meal[] = [
       "Toss noodles with cucumber, edamame, sesame oil and soy sauce.",
       "Serve cold or at room temperature. Add chili if desired."
     ],
-    benefits: ["Cooling effect reduces hot flash discomfort", "Edamame for plant estrogen", "Light on digestion"],
+    benefits: ["Cooling and refreshing", "Edamame for plant protein", "Light on digestion"],
     kcal: 360, protein: 16, prep: "10 min", price: 1.40,
     tags: ["cooling", "gut-health", "low-cal", "quick"],
   },
@@ -635,7 +638,7 @@ const DINNERS: Meal[] = [
     ],
     benefits: ["Omega-3 for anti-inflammatory support", "Vitamin A from sweet potato for mucosal tissue health", "Vitamin C from broccoli for collagen"],
     kcal: 480, protein: 38, prep: "30 min", price: 2.40,
-    tags: ["anti-inflammatory", "high-protein", "bone-strength", "joint-support", "collagen-support", "pelvic-health"],
+    tags: ["anti-inflammatory", "high-protein", "bone-strength", "joint-support", "collagen-support", "focus-support"],
   },
   {
     title: "Turkey & Vegetable Stir-Fry",
@@ -649,9 +652,9 @@ const DINNERS: Meal[] = [
       "Add soy sauce, toss everything together.",
       "Serve over rice."
     ],
-    benefits: ["Zinc from turkey supports pelvic tissue repair", "Vitamin C from peppers", "Quick and satisfying"],
+    benefits: ["Zinc from turkey supports tissue repair", "Vitamin C from peppers", "Quick and satisfying"],
     kcal: 520, protein: 40, prep: "20 min", price: 2.00,
-    tags: ["high-protein", "energy-boost", "metabolism", "pelvic-health", "collagen-support"],
+    tags: ["high-protein", "energy-boost", "metabolism", "focus-support", "collagen-support"],
   },
   {
     title: "White Bean & Spinach Stew",
@@ -664,7 +667,7 @@ const DINNERS: Meal[] = [
       "Stir in spinach until wilted (2 min).",
       "Season with salt and pepper. Serve with bread for dipping."
     ],
-    benefits: ["Iron for energy and oxygen transport", "Fiber supports healthy bowel function (reduces pelvic pressure)", "Plant protein"],
+    benefits: ["Iron for energy and oxygen transport", "Fiber supports healthy digestion", "Plant protein"],
     kcal: 420, protein: 24, prep: "15 min", price: 1.30,
     tags: ["gut-health", "anti-inflammatory", "energy-boost", "high-protein"],
   },
@@ -695,7 +698,7 @@ const SNACKS: Meal[] = [
       "Cool under cold water, peel.",
       "Serve with almonds. Can be prepped in advance.",
     ],
-    benefits: ["Complete protein", "Vitamin E from almonds", "Healthy fats for hormones"],
+    benefits: ["Complete protein", "Vitamin E from almonds", "Healthy fats for brain function"],
     kcal: 250, protein: 18, prep: "10 min", price: 0.80,
     tags: ["high-protein", "hormone-balance", "energy-boost"],
   },
@@ -709,7 +712,7 @@ const SNACKS: Meal[] = [
       "Peel and slice kiwi on top.",
       "Sprinkle ground flaxseeds.",
     ],
-    benefits: ["Vitamin C boosts collagen", "Probiotics for gut", "Flax supports estrogen balance"],
+    benefits: ["Vitamin C boosts collagen", "Probiotics for gut", "Omega-3 from flaxseeds"],
     kcal: 170, protein: 10, prep: "2 min", price: 0.70,
     tags: ["gut-health", "hormone-balance", "quick", "cooling", "collagen-support"],
   },
@@ -745,7 +748,7 @@ const SNACKS: Meal[] = [
   },
   {
     title: "Trail Mix Energy Handful",
-    subtitle: "Mineral-rich hormone snack",
+    subtitle: "Mineral-rich brain snack",
     ingredients: ["Walnuts", "Pumpkin seeds", "Dried apricots", "Dark chocolate chips"],
     amounts: ["6 halves", "1 tbsp", "3 pieces", "1 tsp"],
     steps: [
@@ -788,7 +791,7 @@ const SNACKS: Meal[] = [
   },
   {
     title: "Pumpkin Seed & Dark Chocolate Trail Mix",
-    subtitle: "Zinc-rich pelvic health snack",
+    subtitle: "Zinc-rich recovery snack",
     ingredients: ["Pumpkin seeds", "Dark chocolate chips", "Almonds", "Dried apricots"],
     amounts: ["2 tbsp", "1 tbsp", "10 almonds", "3 pieces"],
     steps: [
@@ -798,7 +801,7 @@ const SNACKS: Meal[] = [
     ],
     benefits: ["Zinc from pumpkin seeds for tissue repair", "Magnesium from dark chocolate", "Iron from apricots"],
     kcal: 220, protein: 8, prep: "1 min", price: 0.70,
-    tags: ["energy-boost", "quick", "anti-inflammatory", "pelvic-health", "collagen-support"],
+    tags: ["energy-boost", "quick", "anti-inflammatory", "focus-support", "collagen-support"],
   },
   {
     title: "Turmeric Golden Milk",
@@ -825,7 +828,7 @@ const SNACKS: Meal[] = [
       "Spread on rice cakes.",
       "Sprinkle chili flakes if desired."
     ],
-    benefits: ["Healthy fats for hormone production", "Fiber for satiety", "Quick energy without sugar crash"],
+    benefits: ["Healthy fats for brain function", "Fiber for satiety", "Quick energy without sugar crash"],
     kcal: 200, protein: 4, prep: "3 min", price: 0.60,
     tags: ["hormone-balance", "quick", "energy-boost"],
   },
@@ -855,7 +858,7 @@ const SNACKS: Meal[] = [
       "Place tomato half and mint leaf, roll up.",
       "Secure with toothpick if needed."
     ],
-    benefits: ["Hydrating and cooling for hot flashes", "Protein from chickpeas", "Very low calorie"],
+    benefits: ["Hydrating and refreshing", "Protein from chickpeas", "Very low calorie"],
     kcal: 130, protein: 6, prep: "5 min", price: 0.50,
     tags: ["cooling", "low-cal", "gut-health", "quick"],
   },
@@ -1004,16 +1007,17 @@ export function getDayMealPlan(
 
   // Focus description based on top tags
   const focusMap: Record<string, string> = {
-    "cooling": "Cooling & Hormone Balance",
+    "cooling": "Light & Refreshing",
     "sleep-support": "Sleep Recovery Nutrition",
     "anti-inflammatory": "Anti-Inflammatory Focus",
     "metabolism": "Metabolism Boost",
     "high-protein": "High Protein Day",
     "gut-health": "Gut Health & Digestion",
-    "hormone-balance": "Hormone Support",
+    "hormone-balance": "Balanced Nutrition",
     "joint-support": "Joint & Bone Support",
     "mood-lift": "Mood & Energy Lift",
     "energy-boost": "Energy Optimization",
+    "focus-support": "Focus & Brain Fuel",
   };
   const focus = priorityTags[0] ? (focusMap[priorityTags[0]] || "Balanced Nutrition") : "Balanced Nutrition";
 

@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const runtime = "edge";
-export const alt = "Veronica Method - The Complete Menopause Program";
+export const alt = "DeskReset - Wellness for Desk Workers";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -40,7 +40,7 @@ export default async function Image() {
               fontFamily: "serif",
             }}
           >
-            Veronica Method
+            DeskReset
           </div>
           <div
             style={{
@@ -51,7 +51,7 @@ export default async function Image() {
               lineHeight: 1.4,
             }}
           >
-            The Complete Menopause Program — Exercises, Nutrition & Supplements for Women 40+
+            The Complete Desk Wellness Program — Exercises, Posture & Ergonomics for Desk Workers
           </div>
           <div
             style={{

@@ -13,7 +13,7 @@ export default function DownloadPage() {
         <div className="text-5xl mb-4">📱</div>
         <h1 className="text-4xl text-[#4a3f44] mb-2">Get the App</h1>
         <p className="text-[#5a4550] max-w-md mx-auto">
-          Download Veronica Method on your phone. Use it like a native app — offline support, push notifications, quick access.
+          Download DeskReset on your phone. Use it like a native app — offline support, push notifications, quick access.
         </p>
       </section>
 
@@ -30,7 +30,7 @@ export default function DownloadPage() {
             </p>
           </div>
           <a
-            href="/menopause-program.apk"
+            href="/desk-reset.apk"
             download
             className="btn-primary px-5 py-2.5 text-sm shrink-0"
           >
@@ -120,8 +120,8 @@ export default function DownloadPage() {
         <p className="text-xs text-[#5a4550] mb-4">On desktop? Scan this QR code with your phone camera.</p>
         <div className="inline-block p-3 bg-white rounded-2xl border border-[#f0e3e8] shadow-sm">
           <img
-            src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://veronica-method.vercel.app/download&color=6b3a4d&bgcolor=ffffff"
-            alt="QR code to download Veronica Method app"
+            src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://desk-reset.vercel.app/download&color=6b3a4d&bgcolor=ffffff"
+            alt="QR code to download DeskReset app"
             width={200}
             height={200}
             className="rounded-lg"

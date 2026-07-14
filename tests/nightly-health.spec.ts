@@ -1,6 +1,6 @@
 import { test, expect } from "@playwright/test";
 
-const BASE_URL = process.env.TEST_BASE_URL || "https://menopause-program.vercel.app";
+const BASE_URL = process.env.TEST_BASE_URL || "https://desk-reset.vercel.app";
 
 test.describe("Nightly Health Check", () => {
   test.describe("Critical Pages Load", () => {

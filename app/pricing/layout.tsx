@@ -3,10 +3,10 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Plans & Pricing",
   description:
-    "Choose your Veronica Method plan. Glow (€29/30 days) or Elite (€79/90 days). Personalized exercises, meal plans under €7/day, progress tracking. 30-day money-back guarantee.",
+    "Choose your DeskReset plan. Pro (€29/30 days) or Elite (€79/90 days). Personalized desk exercises, posture correction, progress tracking. 30-day money-back guarantee.",
   openGraph: {
-    title: "Veronica Method — Plans & Pricing",
-    description: "Personalized menopause wellness programs from €29. 30-day money-back guarantee.",
+    title: "DeskReset — Plans & Pricing",
+    description: "Personalized desk wellness programs from €29. 30-day money-back guarantee.",
   },
 };
 
@@ -19,9 +19,9 @@ export default function PricingLayout({ children }: { children: React.ReactNode 
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "Product",
-            name: "Veronica Method",
-            description: "Complete menopause wellness program with personalized exercises, nutrition plans and supplement guidance.",
-            brand: { "@type": "Brand", name: "Veronica Method" },
+            name: "DeskReset",
+            description: "Complete desk wellness program with personalized exercises, posture correction and ergonomic guidance.",
+            brand: { "@type": "Brand", name: "DeskReset" },
             offers: [
               {
                 "@type": "Offer",
@@ -30,7 +30,7 @@ export default function PricingLayout({ children }: { children: React.ReactNode 
                 priceCurrency: "EUR",
                 availability: "https://schema.org/InStock",
                 priceValidUntil: "2027-12-31",
-                description: "30-day menopause wellness program",
+                description: "30-day desk wellness program",
               },
               {
                 "@type": "Offer",
