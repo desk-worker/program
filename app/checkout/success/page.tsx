@@ -66,7 +66,7 @@ function SuccessContent() {
 
         <p className="text-[#7b6870] text-xl max-w-2xl mx-auto leading-relaxed">
           Your <strong>{plan} Plan</strong> is now fully active. We&apos;ve
-          unlocked your complete hormone-balancing menu and daily movement guide.
+          unlocked your complete anti-inflammatory menu and daily movement guide.
         </p>
       </section>
 

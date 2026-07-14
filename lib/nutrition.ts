@@ -33,7 +33,7 @@ export type Meal = {
 
 export type MealTag =
   | "anti-inflammatory"
-  | "hormone-balance"
+  | "balanced-nutrition"
   | "sleep-support"
   | "cooling"
   | "gut-health"
@@ -156,7 +156,7 @@ const BREAKFASTS: Meal[] = [
     ],
     benefits: ["High fiber for digestion", "Flax supports brain function", "Cinnamon stabilizes blood sugar"],
     kcal: 330, protein: 12, prep: "5 min + overnight", price: 0.75,
-    tags: ["hormone-balance", "gut-health", "low-cal"],
+    tags: ["balanced-nutrition", "gut-health", "low-cal"],
   },
   {
     title: "Greek Yogurt Power Bowl",
@@ -220,7 +220,7 @@ const BREAKFASTS: Meal[] = [
     ],
     benefits: ["Omega-3 for brain and joints", "Fiber for satiety", "Calcium from milk"],
     kcal: 310, protein: 14, prep: "5 min + 3h set", price: 0.90,
-    tags: ["joint-support", "sleep-support", "hormone-balance", "gut-health"],
+    tags: ["joint-support", "sleep-support", "balanced-nutrition", "gut-health"],
   },
   {
     title: "Avocado Toast with Seeds",
@@ -236,7 +236,7 @@ const BREAKFASTS: Meal[] = [
     ],
     benefits: ["Healthy fats support brain function", "Zinc from pumpkin seeds", "Fiber for digestion"],
     kcal: 370, protein: 12, prep: "5 min", price: 1.20,
-    tags: ["hormone-balance", "energy-boost", "quick"],
+    tags: ["balanced-nutrition", "energy-boost", "quick"],
   },
   {
     title: "Warm Cinnamon Porridge",
@@ -268,7 +268,7 @@ const BREAKFASTS: Meal[] = [
     ],
     benefits: ["Casein protein for long satiety", "Refreshing and light", "Omega-3 from flaxseeds"],
     kcal: 280, protein: 28, prep: "3 min", price: 1.00,
-    tags: ["cooling", "high-protein", "quick", "hormone-balance"],
+    tags: ["cooling", "high-protein", "quick", "balanced-nutrition"],
   },
   {
     title: "Collagen Berry Smoothie Bowl",
@@ -394,9 +394,9 @@ const LUNCHES: Meal[] = [
       "Top with sardines and green beans.",
       "Squeeze lemon over everything and season."
     ],
-    benefits: ["Sardines: best budget source of omega-3", "Sweet potato for vitamin A", "Supports progesterone production"],
+    benefits: ["Sardines: best budget source of omega-3", "Sweet potato for vitamin A", "Supports sustained energy"],
     kcal: 460, protein: 32, prep: "12 min", price: 1.50,
-    tags: ["hormone-balance", "joint-support", "bone-strength", "anti-inflammatory"],
+    tags: ["balanced-nutrition", "joint-support", "bone-strength", "anti-inflammatory"],
   },
   {
     title: "Lentil Soup with Cumin",
@@ -543,7 +543,7 @@ const DINNERS: Meal[] = [
     ],
     benefits: ["Best source of omega-3 for brain health", "Broccoli supports detoxification", "Anti-inflammatory meal"],
     kcal: 440, protein: 38, prep: "20 min", price: 2.40,
-    tags: ["hormone-balance", "anti-inflammatory", "high-protein", "bone-strength"],
+    tags: ["balanced-nutrition", "anti-inflammatory", "high-protein", "bone-strength"],
   },
   {
     title: "Chickpea & Spinach Curry",
@@ -591,7 +591,7 @@ const DINNERS: Meal[] = [
     ],
     benefits: ["Sweet potato: vitamin A for skin", "Beans for plant protein", "Probiotics from yogurt"],
     kcal: 410, protein: 18, prep: "12 min", price: 1.10,
-    tags: ["hormone-balance", "gut-health", "mood-lift", "low-cal"],
+    tags: ["balanced-nutrition", "gut-health", "mood-lift", "low-cal"],
   },
   {
     title: "One-Pan Garlic Chicken & Veggies",
@@ -700,7 +700,7 @@ const SNACKS: Meal[] = [
     ],
     benefits: ["Complete protein", "Vitamin E from almonds", "Healthy fats for brain function"],
     kcal: 250, protein: 18, prep: "10 min", price: 0.80,
-    tags: ["high-protein", "hormone-balance", "energy-boost"],
+    tags: ["high-protein", "balanced-nutrition", "energy-boost"],
   },
   {
     title: "Kiwi & Flax Yogurt Pot",
@@ -714,7 +714,7 @@ const SNACKS: Meal[] = [
     ],
     benefits: ["Vitamin C boosts collagen", "Probiotics for gut", "Omega-3 from flaxseeds"],
     kcal: 170, protein: 10, prep: "2 min", price: 0.70,
-    tags: ["gut-health", "hormone-balance", "quick", "cooling", "collagen-support"],
+    tags: ["gut-health", "balanced-nutrition", "quick", "cooling", "collagen-support"],
   },
   {
     title: "Banana & Peanut Butter Bites",
@@ -758,7 +758,7 @@ const SNACKS: Meal[] = [
     ],
     benefits: ["Walnuts for omega-3", "Pumpkin seeds for zinc", "Apricots for iron"],
     kcal: 200, protein: 6, prep: "1 min", price: 0.75,
-    tags: ["hormone-balance", "bone-strength", "energy-boost", "joint-support"],
+    tags: ["balanced-nutrition", "bone-strength", "energy-boost", "joint-support"],
   },
   {
     title: "Warm Turmeric Milk",
@@ -830,7 +830,7 @@ const SNACKS: Meal[] = [
     ],
     benefits: ["Healthy fats for brain function", "Fiber for satiety", "Quick energy without sugar crash"],
     kcal: 200, protein: 4, prep: "3 min", price: 0.60,
-    tags: ["hormone-balance", "quick", "energy-boost"],
+    tags: ["balanced-nutrition", "quick", "energy-boost"],
   },
   {
     title: "Protein Banana Bites",
@@ -1013,7 +1013,7 @@ export function getDayMealPlan(
     "metabolism": "Metabolism Boost",
     "high-protein": "High Protein Day",
     "gut-health": "Gut Health & Digestion",
-    "hormone-balance": "Balanced Nutrition",
+    "balanced-nutrition": "Balanced Nutrition",
     "joint-support": "Joint & Bone Support",
     "mood-lift": "Mood & Energy Lift",
     "energy-boost": "Energy Optimization",

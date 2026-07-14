@@ -136,7 +136,7 @@ export default function ShoppingPage() {
         <h1 className="text-5xl mb-4 text-[#4a3f44]">Your Grocery List</h1>
         <p className="text-[#7b6870] text-lg">
           Auto-generated from your personalized meal plan. Budget-friendly and
-          hormone-safe.
+          anti-inflammatory.
         </p>
       </section>
 

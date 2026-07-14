@@ -8,7 +8,7 @@ export default function ElitePlanPage() {
     "90-Day Full Transformation Roadmap",
     "Advanced belly tone phases",
     "Strength after 40 protocols",
-    "Pelvic floor recovery system",
+    "Deep core stability system",
     "Joint pain & mobility protocols",
     "Monthly reassessment engine",
     "VIP premium guided sessions",
@@ -31,7 +31,7 @@ export default function ElitePlanPage() {
     ["Program Length", "90 Days"],
     ["Guided Sessions", "Premium Library"],
     ["Reassessments", "Monthly Smart Upgrades"],
-    ["Pelvic Floor Support", "Included"],
+    ["Deep Core Support", "Included"],
     ["Advanced Body Sculpt", "Included"],
     ["Priority Updates", "Included"],
   ];

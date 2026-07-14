@@ -42,7 +42,7 @@ export const plans: Record<PlanType, PlanData> = {
     features: [
       "90-Day Premium Roadmap",
       "Everything in Glow",
-      "Pelvic floor restore",
+      "Deep core & stability",
       "Advanced sculpt phases",
       "Monthly reassessments",
       "VIP premium library",

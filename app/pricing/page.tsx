@@ -83,7 +83,7 @@ function PricingContent() {
       features: [
         "Everything in Glow",
         "90-Day Roadmap",
-        "Pelvic floor restore",
+        "Deep core & stability",
         "Monthly reassessments",
         "VIP premium library",
       ],
@@ -135,7 +135,7 @@ function PricingContent() {
         </p>
 
         <h1 className="text-5xl md:text-7xl mb-6">
-          Premium Plans Designed For Women 40+
+          Premium Plans Designed For Desk Workers
         </h1>
 
         <p className="max-w-3xl mx-auto text-[#7b6870] text-xl leading-relaxed mb-6">
@@ -206,7 +206,7 @@ function PricingContent() {
             ["Program Length", "30 Days", "90 Days"],
             ["Guided Sessions", "Yes", "Premium Library"],
             ["Reassessments", "Basic", "Monthly Smart"],
-            ["Pelvic Floor Restore", "—", "Yes"],
+            ["Deep Core & Stability", "—", "Yes"],
             ["Advanced Sculpt Phases", "—", "Yes"],
             ["Progress Dashboard", "Yes", "Advanced"],
           ].map(([feature, glow, elite]) => (
@@ -251,7 +251,7 @@ function PricingContent() {
             },
             {
               q: "What's the difference between Glow and Elite?",
-              a: "Glow is a 30-day program perfect for getting started. Elite is 90 days with advanced phases, pelvic floor recovery, monthly reassessments and a premium exercise library.",
+              a: "Glow is a 30-day program perfect for getting started. Elite is 90 days with advanced phases, deep core stability work, monthly reassessments and a premium exercise library.",
             },
             {
               q: "Do I need any equipment?",

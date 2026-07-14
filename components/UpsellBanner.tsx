@@ -43,7 +43,7 @@ export default function UpsellBanner() {
           </h3>
           <p className="text-sm text-[#7b6870]">
             You&apos;re almost done with Glow! Continue your transformation with
-            60 more days of advanced exercises, pelvic floor recovery, and monthly
+            60 more days of advanced exercises, deep core stability work, and monthly
             reassessments.
           </p>
           <p className="text-xs text-[#d8a7b5] font-bold mt-1">

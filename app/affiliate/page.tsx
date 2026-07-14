@@ -150,7 +150,7 @@ export default function AffiliatePage() {
             {[
               {
                 platform: "Instagram Story",
-                text: `🌸 I found this amazing wellness app for women 40+. Personalized exercises, meal plans under €7/day, and it actually works!\n\nTry it free → ${affiliateLink}`,
+                text: `🪑 I found this amazing wellness app for desk workers. Personalized exercises, posture fixes, and it actually works!\n\nTry it free → ${affiliateLink}`,
               },
               {
                 platform: "Facebook Post",

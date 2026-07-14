@@ -73,7 +73,7 @@ export default function ResultsPage() {
         <p className="uppercase tracking-[0.25em] text-xs text-[#b98fa1] mb-4 font-bold">
           Analysis Complete
         </p>
-        <h1 className="text-5xl mb-4 text-[#4a3f44] tracking-tight">Your Hormone-Balance Blueprint</h1>
+        <h1 className="text-5xl mb-4 text-[#4a3f44] tracking-tight">Your Wellness Blueprint</h1>
         <p className="text-[#7b6870] text-xl max-w-2xl mx-auto leading-relaxed">
           Based on your profile, we&apos;ve optimized a plan to support your metabolism 
           and manage {data.symptoms?.length ? data.symptoms[0].toLowerCase() : "hormonal balance"} effectively.
@@ -96,7 +96,7 @@ export default function ResultsPage() {
             <div className="bg-[#fdf2f5] p-6 rounded-[30px] border border-[#f8d7e1] text-center min-w-[200px]">
               <p className="text-[10px] uppercase tracking-widest text-[#b98fa1] font-bold mb-1">Weekly Grocery Budget</p>
               <p className="text-4xl font-semibold text-[#4a3f44]">€{nutrition.weeklyBudget}</p>
-              <p className="text-xs text-[#7b6870] mt-1">Hormone-safe ingredients only</p>
+              <p className="text-xs text-[#7b6870] mt-1">Anti-inflammatory ingredients</p>
             </div>
           </div>
         </div>
@@ -237,7 +237,7 @@ export default function ResultsPage() {
             Get My Full 28-Day Plan
           </Link>
           <p className="text-sm text-[#7b6870]">
-            Join 1,000+ women balancing hormones on a budget.
+            Join 1,000+ desk workers improving their health on a budget.
           </p>
         </div>
       </section>

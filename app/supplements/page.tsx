@@ -270,7 +270,7 @@ export default function SupplementsPage() {
         <section className="soft-card p-5 text-center">
           <p className="text-xs text-[#b98fa1] italic">
             ⚕️ Always consult your doctor before starting any supplement, especially if you take medication.
-            Doses are general guidelines based on current research for women 40+.
+            Doses are general guidelines based on current research for desk workers.
           </p>
         </section>
       </div>

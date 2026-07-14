@@ -65,7 +65,7 @@ export default function FreeGuidePage() {
           <p className="uppercase tracking-[0.2em] text-[10px] text-[#a8687a] font-bold mb-3">Free Download</p>
           <h1 className="text-3xl text-[#4a3f44] mb-4">The Complete Desk Worker Wellness Guide</h1>
           <p className="text-sm text-[#5a4550] mb-6">
-            A 30-page evidence-based guide covering exercises, nutrition, supplements and daily routines for women 40+.
+            A 30-page evidence-based guide covering exercises, nutrition, supplements and daily routines for desk workers.
           </p>
 
           <div className="space-y-3 mb-6">
@@ -73,7 +73,7 @@ export default function FreeGuidePage() {
               "10 best desk exercises for back pain & posture",
               "7-day meal plan under €7/day with recipes",
               "Complete supplement guide with doses & timing",
-              "Pelvic floor rehabilitation protocol",
+              "Deep core stability protocol",
               "Daily routine templates (10, 20, 30 min)",
               "Symptom tracker printable worksheet",
               "Budget shopping list template",

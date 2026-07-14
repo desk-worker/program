@@ -47,7 +47,7 @@ const CATEGORY_LABELS: Record<string, string> = {
   mobility: "Mobility",
   balance: "Balance",
   breathing: "Breathing",
-  pelvic: "Pelvic Floor",
+  pelvic: "Deep Core",
   posture: "Posture",
 };
 
