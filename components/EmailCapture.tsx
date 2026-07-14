@@ -51,9 +51,9 @@ export default function EmailCapture() {
       <div className="fixed bottom-4 right-4 z-40 max-w-xs animate-in fade-in">
         <div className="soft-card p-5 shadow-xl border border-[#d8a7b5]/20">
           <div className="text-center">
-            <div className="text-2xl mb-1">🌸</div>
+            <div className="text-2xl mb-1">✅</div>
             <p className="text-sm text-[#4a3f44] font-medium">Thank you!</p>
-            <p className="text-xs text-[#7b6870]">Your free plan is on the way.</p>
+            <p className="text-xs text-[#7b6870]">Your free desk reset plan is on the way.</p>
           </div>
         </div>
       </div>
@@ -75,10 +75,10 @@ export default function EmailCapture() {
         </button>
 
         <p className="text-sm text-[#4a3f44] font-medium mb-1">
-          Free 3-Day Starter Plan ✨
+          Relieve Desk Stiffness in 3 Days 🪑
         </p>
         <p className="text-[11px] text-[#7b6870] mb-3">
-          Meals + exercises delivered to your inbox.
+          Daily desk exercises + posture tips delivered to your inbox.
         </p>
 
         <form onSubmit={handleSubmit} className="flex gap-2">

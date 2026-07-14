@@ -31,8 +31,8 @@ body {
 
 /* =======================================================
    DeskReset PREMIUM THEME
-   Light: prljavo roza / dusty rose — toplo, mekano
-   Dark: royal ljubičasta sa zlatnim/narandžastim akcentima
+   Light: blue-gray professional palette
+   Dark: royal purple with golden/orange accents
 ======================================================= */
 
 :root {
@@ -70,9 +70,7 @@ html.dark {
 @layer base {
   body {
     background-color: var(--bg-base) !important;
-    background-image: url("/VM-bg-pattern.png") !important;
-    background-repeat: repeat !important;
-    background-size: 450px !important;
+    background-image: none !important;
     color: var(--text-main);
     font-family: "Inter", sans-serif;
     min-height: 100vh;
@@ -173,10 +171,74 @@ a:focus-visible {
 }
 
 /* =======================================================
-   READABILITY — pojačan kontrast za muted boje
+   READABILITY — remap old pink/rose colors to blue-gray
+   These overrides ensure inline Tailwind classes using old
+   hex colors display correctly with the new blue palette.
 ======================================================= */
 
-/* Keep default text colors — they already have good contrast on light blue-gray bg */
+/* Accent text colors → blue */
+.text-\[\#d8a7b5\] { color: #2563eb !important; }
+.text-\[\#d6a7b1\] { color: #3b82f6 !important; }
+.text-\[\#b98fa1\] { color: #64748b !important; }
+.text-\[\#b87d8e\] { color: #2563eb !important; }
+.text-\[\#c4909e\] { color: #2563eb !important; }
+.text-\[\#8f5d6f\] { color: #1d4ed8 !important; }
+.text-\[\#8f6878\] { color: #475569 !important; }
+.text-\[\#7f5665\] { color: #2563eb !important; }
+.text-\[\#b38d98\] { color: #64748b !important; }
+.text-\[\#7d5565\] { color: #475569 !important; }
+.text-\[\#a8687a\] { color: #2563eb !important; }
+
+/* Muted text → slate */
+.text-\[\#7b6870\] { color: #475569 !important; }
+.text-\[\#6f5a62\] { color: #475569 !important; }
+.text-\[\#5a4550\] { color: #334155 !important; }
+.text-\[\#4d3842\] { color: #334155 !important; }
+
+/* Dark text → slate-900 */
+.text-\[\#4a3f44\] { color: #1e293b !important; }
+.text-\[\#2a1a22\] { color: #0f172a !important; }
+.text-\[\#3d2b32\] { color: #1e293b !important; }
+.text-\[\#2e1f26\] { color: #0f172a !important; }
+
+/* Accent backgrounds → blue-50/blue-100 */
+.bg-\[\#fdf2f5\] { background-color: #eff6ff !important; }
+.bg-\[\#fdf2f5\]\/80 { background-color: rgba(239, 246, 255, 0.8) !important; }
+.bg-\[\#fdf2f5\]\/60 { background-color: rgba(239, 246, 255, 0.6) !important; }
+.bg-\[\#fdf2f5\]\/50 { background-color: rgba(239, 246, 255, 0.5) !important; }
+.bg-\[\#fff4f7\] { background-color: #eff6ff !important; }
+.bg-\[\#fff1f5\] { background-color: #eff6ff !important; }
+.bg-\[\#ffe7ef\] { background-color: #dbeafe !important; }
+
+/* Accent solid backgrounds → blue */
+.bg-\[\#d8a7b5\] { background-color: #2563eb !important; }
+.bg-\[\#d9a8b8\] { background-color: #2563eb !important; }
+.bg-\[\#a8687a\] { background-color: #2563eb !important; }
+
+/* Borders → slate/blue */
+.border-\[\#f0e3e8\] { border-color: #e2e8f0 !important; }
+.border-\[\#f0e3e8\]\/50 { border-color: rgba(226, 232, 240, 0.5) !important; }
+.border-\[\#f8d7e1\] { border-color: #bfdbfe !important; }
+.border-\[\#f8e1e7\] { border-color: #bfdbfe !important; }
+.border-\[\#ead8de\] { border-color: #cbd5e1 !important; }
+.border-\[\#d8a7b5\] { border-color: #2563eb !important; }
+.border-\[\#d6a7b1\] { border-color: #3b82f6 !important; }
+.border-\[\#d8a7b5\]\/20 { border-color: rgba(37, 99, 235, 0.2) !important; }
+.border-\[\#d8a7b5\]\/30 { border-color: rgba(37, 99, 235, 0.3) !important; }
+
+/* Gradient stops → blue */
+.from-\[\#d8a7b5\] { --tw-gradient-from: #3b82f6 !important; }
+.to-\[\#c58d9d\] { --tw-gradient-to: #1d4ed8 !important; }
+.from-\[\#f8d8df\] { --tw-gradient-from: #bfdbfe !important; }
+.to-\[\#d5a6b1\] { --tw-gradient-to: #2563eb !important; }
+.from-\[\#d8a7b4\] { --tw-gradient-from: #3b82f6 !important; }
+.via-\[\#c995a6\] { --tw-gradient-via: #2563eb !important; }
+.to-\[\#b78b9a\] { --tw-gradient-to: #1d4ed8 !important; }
+.from-\[\#f1d4dc\] { --tw-gradient-from: #bfdbfe !important; }
+.via-\[\#ddb5c2\] { --tw-gradient-via: #93c5fd !important; }
+.to-\[\#c897a6\] { --tw-gradient-to: #3b82f6 !important; }
+.from-\[\#8b5a6b\] { --tw-gradient-from: #1d4ed8 !important; }
+.to-\[\#6b3a4d\] { --tw-gradient-to: #1e40af !important; }
 
 /* =======================================================
    GLOBAL SPACING OVERRIDES

@@ -41,11 +41,11 @@ export default function ExitIntent() {
           ✕
         </button>
 
-        <div className="text-4xl mb-3">🌸</div>
-        <h2 className="text-2xl text-[#4a3f44] mb-2">Wait — Special Offer Just For You</h2>
+        <div className="text-4xl mb-3">🪑</div>
+        <h2 className="text-2xl text-[#4a3f44] mb-2">Wait — Desk Workers Get 20% Off</h2>
         <p className="text-sm text-[#7b6870] mb-4">
-          Get <span className="font-bold text-[#d8a7b5]">20% off</span> your
-          first plan. Use code at checkout:
+          Fix your posture, reduce back pain, and feel better at work.
+          Get <span className="font-bold text-[#d8a7b5]">20% off</span> with code:
         </p>
 
         <div className="bg-[#fdf2f5] border-2 border-dashed border-[#d8a7b5] rounded-xl p-4 mb-5">

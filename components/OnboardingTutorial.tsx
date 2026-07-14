@@ -4,33 +4,33 @@ import { useEffect, useState } from "react";
 
 const STEPS = [
   {
-    icon: "🧘‍♀️",
-    title: "Your Daily Program",
-    desc: "Personalized exercises based on your symptoms. New routine every day, progressive difficulty.",
+    icon: "🪑",
+    title: "Your Daily Desk Breaks",
+    desc: "Personalized exercises designed to undo 8 hours of sitting. New routine every day, progressive difficulty.",
     position: "top",
   },
   {
     icon: "🥗",
-    title: "Budget Meal Plans",
-    desc: "4 meals per day under €7. Full recipes with ingredients, amounts and prep steps.",
+    title: "Brain-Fuel Nutrition",
+    desc: "Desk-friendly meals you can prep on Sunday. Anti-inflammatory, under €7/day, with shopping lists.",
     position: "middle",
   },
   {
     icon: "💊",
     title: "Supplement Guide",
-    desc: "Vitamins and minerals tailored to your symptoms with exact doses.",
+    desc: "Vitamins for desk workers: eye health, anti-inflammation, energy and focus — with exact doses.",
     position: "middle",
   },
   {
     icon: "📊",
-    title: "Track Your Progress",
-    desc: "Daily check-ins, sleep & energy graphs, achievements and weekly summaries.",
+    title: "Track Pain & Progress",
+    desc: "Daily check-ins, back pain tracking, energy graphs, achievements and weekly summaries.",
     position: "bottom",
   },
   {
-    icon: "🛒",
-    title: "Shopping Lists",
-    desc: "Auto-generated grocery lists for the week. Print or save as PDF.",
+    icon: "⏰",
+    title: "Break Reminders",
+    desc: "Smart reminders to take movement breaks. Never sit for too long without resetting.",
     position: "bottom",
   },
 ];

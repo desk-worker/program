@@ -61,14 +61,14 @@ function PricingContent() {
       price: "€29",
       badge: "Most Popular",
       subtitle:
-        "30-day feminine reset for sleep, confidence and body comfort.",
+        "30-day desk reset: fix posture, reduce stiffness, sleep better.",
       href: "/plans/glow",
       cta: "Explore Glow",
       features: [
         "30-Day Program",
         "Daily guided sessions",
         "Sleep + stress support",
-        "Belly tone routines",
+        "Posture correction routines",
         "Progress dashboard",
       ],
     },
@@ -207,7 +207,7 @@ function PricingContent() {
             ["Guided Sessions", "Yes", "Premium Library"],
             ["Reassessments", "Basic", "Monthly Smart"],
             ["Deep Core & Stability", "—", "Yes"],
-            ["Advanced Sculpt Phases", "—", "Yes"],
+            ["Advanced Mobility Phases", "—", "Yes"],
             ["Progress Dashboard", "Yes", "Advanced"],
           ].map(([feature, glow, elite]) => (
             <div
